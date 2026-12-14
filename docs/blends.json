@@ -1,0 +1,324 @@
+{
+  "apple/project/01_Reimu.blend": {
+    "bytes": 3051974,
+    "sha256": "897fbdd7b1c88972da74a7d146fda1b7de39802da51b393d32a2a2b17680f676",
+    "objects": 295,
+    "actions": 106,
+    "cameras": 1
+  },
+  "apple/project/02_Marisa.blend": {
+    "bytes": 3273724,
+    "sha256": "1b719254f6e2ee1f6858f5178f6dbf5c460fdee8626bc7d3a1bbfeff1354320b",
+    "objects": 421,
+    "actions": 29,
+    "cameras": 1
+  },
+  "closing/project/4201_autumn_Opening_eye.blend": {
+    "bytes": 19350119,
+    "sha256": "976022c01598cdbb4c3c598dbd8738608945d040d21f9fd9224eec45fd6499e2",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4264_autumn_Fan_of_the_boundary.blend": {
+    "bytes": 19341961,
+    "sha256": "7510ef5611b22fd1918f9372ee4d02dc19c68d522f177594a19270db883acd2e",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4422_autumn_Cloud_dancers.blend": {
+    "bytes": 19339671,
+    "sha256": "d65b4308c9c189b0d3aaa00b304d0d0071e22cdfe03bad09eaa96bba1caccdf4",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4629_autumn_Counterpoint.blend": {
+    "bytes": 19354971,
+    "sha256": "d2d05b287c737cc34aef4c8a907feec7e37ab3106f03998126b4993c0c216f86",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4655_autumn_Wind_report.blend": {
+    "bytes": 19350572,
+    "sha256": "bd2cfa062a9083102b3cafbce71ba7316f1fd81cb0d9373937c88d4e8b4522c3",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4794_autumn_Spinning_nib.blend": {
+    "bytes": 19344285,
+    "sha256": "28635e038c42a9e46d182881f4c7c544d5fe638f0cb64800be6f53dc590ec39a",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/4832_autumn_Last_drop_from_the_gourd.blend": {
+    "bytes": 19347574,
+    "sha256": "2f97d646a0e9d7d347af45247689387edcbcb4f0de514b210fe0970fd0df611a",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5057_autumn_The_doll.blend": {
+    "bytes": 19348994,
+    "sha256": "d104c1a21d289173a6ff234beebceccf84cec32ec518888880efe36680008c20",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5230_autumn_Headlong.blend": {
+    "bytes": 19346511,
+    "sha256": "79c97b588bd3efa2cda808199f25b87c1a68b4dd428bbfe74b93a4f96a8770c2",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5418_autumn_Blossom_wind.blend": {
+    "bytes": 19357103,
+    "sha256": "177c1c6880ae77024731fb37a9fe1626c440285a9f70de187372ebf685de755c",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5656_autumn_Arc_of_the_harvest.blend": {
+    "bytes": 19348475,
+    "sha256": "9d6d8c7942b0407d1a6185de9cd7f5ad43aa004727e7bc5624699f355718f075",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5880_autumn_Crown_splash.blend": {
+    "bytes": 19352433,
+    "sha256": "19685ebeb929e65d96a11e79b96c8c5c8315bc14999db3b9b973c16896fe7120",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/5985_autumn_Shrine_maiden_returns.blend": {
+    "bytes": 19353066,
+    "sha256": "89e407f5193e82d7f26106bc758d425cb39c8bf7eab70ac3423a15346ae401a9",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/6106_finale_37_Mirror.blend": {
+    "bytes": 19350684,
+    "sha256": "3cac4b250e7e2bbd090a3966eaad97718adfc5042e23ea913183ade0442bf623",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/6285_finale_38_Circulation.blend": {
+    "bytes": 19348595,
+    "sha256": "930b943e89a1ca2ae958ce1f88c1942a16f565799247bb061b678728a11f7764",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/6412_finale_39_Return_flight.blend": {
+    "bytes": 19347957,
+    "sha256": "3ad96dd709cdc95cd245ae06ac48362652bd47585db81c041a7073da350ba72c",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "closing/project/6466_finale_40_Reprise.blend": {
+    "bytes": 19349112,
+    "sha256": "f24f63e6bd17a23ebff3bb362bc74ad81507b5356ddd33358a32a315b7ea9518",
+    "objects": 3289,
+    "actions": 1320,
+    "cameras": 1
+  },
+  "flights/originals/0367_overture_02_Updraft.blend": {
+    "bytes": 2277562,
+    "sha256": "e3520f108d9af69befe30a5a4309418332f76de165f2a8863ef83b62e342b028",
+    "objects": 1129,
+    "actions": 592,
+    "cameras": 1
+  },
+  "flights/originals/0445_overture_03_Night_flight.blend": {
+    "bytes": 2275346,
+    "sha256": "be3f64dc5d208a214232e17caabe30ab8fd58fbcf44f59c821200787d723a19b",
+    "objects": 1129,
+    "actions": 592,
+    "cameras": 1
+  },
+  "flights/originals/0802_overture_04_A_seed.blend": {
+    "bytes": 2270466,
+    "sha256": "f443149a301f81d6e6bfbc72dd343d4aefa54dcbfb2e5158ada4193f30cac68a",
+    "objects": 1129,
+    "actions": 592,
+    "cameras": 1
+  },
+  "flights/project/0367_overture_02_Updraft.blend": {
+    "bytes": 2274674,
+    "sha256": "2749c6aaf516a3084c739e12fcc1bb58f0114aa6c4001448dcb6c5ebb75ebb19",
+    "objects": 1129,
+    "actions": 592,
+    "cameras": 1
+  },
+  "flights/project/0532_overture_03_Night_flight.blend": {
+    "bytes": 7135215,
+    "sha256": "deaab3ef85aecfd3580e444be10d2e4b242b5e46979007a2a1fb65e015aaa820",
+    "objects": 857,
+    "actions": 437,
+    "cameras": 1
+  },
+  "flights/project/0802_overture_04_A_seed.blend": {
+    "bytes": 2273559,
+    "sha256": "2a8a532cf9d7f11e46d16baa0b7c5598270abf230415112ce4a8effebaa0160f",
+    "objects": 1129,
+    "actions": 592,
+    "cameras": 1
+  },
+  "middle/project/1741_scarlet_Half_phantom.blend": {
+    "bytes": 4911581,
+    "sha256": "ab055a2522ebbd6ba89b57b5b9853cc029c22a6a5e9dcbf546da2c9d674d99d7",
+    "objects": 946,
+    "actions": 452,
+    "cameras": 1
+  },
+  "middle/project/1884_scarlet_Saigyou_Ayakashi.blend": {
+    "bytes": 4911797,
+    "sha256": "0d407c2ad1aaeab60853c3db33f3475233a034411d004612e5aef55d189ccb81",
+    "objects": 946,
+    "actions": 452,
+    "cameras": 1
+  },
+  "middle/project/1917_scarlet_Ghost_of_spring.blend": {
+    "bytes": 4910470,
+    "sha256": "4b0b53949222c687db2555f97eafe7b69de1fa77202b63767e11c0a9d4b1bf87",
+    "objects": 946,
+    "actions": 452,
+    "cameras": 1
+  },
+  "middle/project/2126_scarlet_Crossing.blend": {
+    "bytes": 4912660,
+    "sha256": "e47654181c65ed662b524bc06704bc5fa5c8b5dda532cd855c4605e11e2ff073",
+    "objects": 946,
+    "actions": 452,
+    "cameras": 1
+  },
+  "middle/project/2356_lunar_Scales.blend": {
+    "bytes": 771471,
+    "sha256": "b00ffcf02c9eaeb6ca1506d6e92761ec98ad7aabe0291531f798d562514d95f8",
+    "objects": 353,
+    "actions": 149,
+    "cameras": 1
+  },
+  "middle/project/3594_lunar_Rabbit_Relay.blend": {
+    "bytes": 20233808,
+    "sha256": "0146d56048745573dce675e64f7b08eb7fe7b88247dbf498a7dd4eefaa84def1",
+    "objects": 1604,
+    "actions": 339,
+    "cameras": 1
+  },
+  "middle/project/3753_lunar_Autumn_Cascade.blend": {
+    "bytes": 20237659,
+    "sha256": "1b3196de8e7a0396ce0ebd35a3b3be4caac799058fa99e3ceae1acd8e76645fb",
+    "objects": 1604,
+    "actions": 339,
+    "cameras": 1
+  },
+  "middle/project/3826_lunar_Sweeping_Leaves.blend": {
+    "bytes": 20232654,
+    "sha256": "788cd51e4322edd5986d83416ee8a5a3762c190f144d1a924ea638ef59627662",
+    "objects": 1604,
+    "actions": 339,
+    "cameras": 1
+  },
+  "middle/project/3962_lunar_Mountain_gods.blend": {
+    "bytes": 20234916,
+    "sha256": "3870157ef22ab4a786b9d7d0e8cc5a3f02dded1e6d31705b757a23c80016147a",
+    "objects": 1604,
+    "actions": 339,
+    "cameras": 1
+  },
+  "project/Bad_Apple_Master.blend": {
+    "bytes": 98497922,
+    "sha256": "b06bc034eaefdc9b0bc5b5c19d0427eb446d035c504442f813c7ac947e3b38fd",
+    "objects": 17742,
+    "actions": 6066,
+    "cameras": 15
+  },
+  "reprise/book/project/0856_scarlet_Grimoire.blend": {
+    "bytes": 2380442,
+    "sha256": "ae862fe3422d97405a94aa8e0b630d0a6e931254700ab491b5bf45d1efe1914f",
+    "objects": 1133,
+    "actions": 589,
+    "cameras": 1
+  },
+  "reprise/ember/project/2541_lunar_Phoenix.blend": {
+    "bytes": 32093035,
+    "sha256": "404bf04541d3785c44b5d55802bf29dbb54b3718584c99e8a2064163236c3aba",
+    "objects": 3630,
+    "actions": 857,
+    "cameras": 1
+  },
+  "reprise/ember/project/2773_lunar_Two_Histories.blend": {
+    "bytes": 32099810,
+    "sha256": "fed289969b7892cdf98babf3ab4ece07ecbaa0d83a228e7c8a6b7a731447c125",
+    "objects": 3630,
+    "actions": 857,
+    "cameras": 1
+  },
+  "reprise/moon/project/2960_lunar_Moonrise.blend": {
+    "bytes": 2240346,
+    "sha256": "e7c1aaefe0222ad117f92727f15c0d599f20978ccf45b60a70bb43fcdf51d9ef",
+    "objects": 288,
+    "actions": 68,
+    "cameras": 1
+  },
+  "reprise/reimu/project/Reimu_v5_1.blend": {
+    "bytes": 1173920,
+    "sha256": "cd70b181cd27becc897cffdd89661c96404708e4c092433878e99892c15f1168",
+    "objects": 213,
+    "actions": 92,
+    "cameras": 1
+  },
+  "reprise/trio/project/3325_lunar_Prismriver.blend": {
+    "bytes": 1471617,
+    "sha256": "b38d171c655fbde58ec9a79921ae1391d44cc4d737a6b23bfe0dc78d1f9db34c",
+    "objects": 1592,
+    "actions": 147,
+    "cameras": 1
+  },
+  "scarlet/project/1091_scarlet_Hospitality.blend": {
+    "bytes": 2602304,
+    "sha256": "1ba376039bbd2353650460ac8b3a96442cfa8deb870d43278b5ba9562f57fdb4",
+    "objects": 863,
+    "actions": 311,
+    "cameras": 1
+  },
+  "scarlet/project/1231_scarlet_Porcelain.blend": {
+    "bytes": 2602888,
+    "sha256": "c2080fa99ad9a40ac61d9734c9dfb2f8bc4ebe902b4a074d07ad81f2b62b8c30",
+    "objects": 863,
+    "actions": 311,
+    "cameras": 1
+  },
+  "scarlet/project/1325_scarlet_Acceleration.blend": {
+    "bytes": 2601753,
+    "sha256": "694776b961be840865a1ca28450e7853c6ae0acb52469688ecedc1d4167f0ea2",
+    "objects": 863,
+    "actions": 311,
+    "cameras": 1
+  },
+  "scarlet/project/1481_scarlet_Shooting_star.blend": {
+    "bytes": 2601678,
+    "sha256": "c1db3b98a4f0c830066b004a5cc4bf671190bc8d6c0c42d613be930e8a962e97",
+    "objects": 863,
+    "actions": 311,
+    "cameras": 1
+  },
+  "scarlet/project/1510_scarlet_Crystal_smile.blend": {
+    "bytes": 2602633,
+    "sha256": "cc8115f0474e8fbcf61bb980ca11ab93eabe8bbc0c0a7101040541aa8977d255",
+    "objects": 863,
+    "actions": 311,
+    "cameras": 1
+  }
+}

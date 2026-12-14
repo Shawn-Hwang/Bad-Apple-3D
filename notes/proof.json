@@ -1,0 +1,322 @@
+[
+  {
+    "actor": "空中接力",
+    "first": 656,
+    "last": 945,
+    "offset": 0,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "掌心离果，镜头绕过果梗，另一只手接住"
+  },
+  {
+    "actor": "飞行展开",
+    "first": 998,
+    "last": 1153,
+    "offset": 290,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "由唇边拉远至侧面全身"
+  },
+  {
+    "actor": "转弯",
+    "first": 1206,
+    "last": 1397,
+    "offset": 446,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "穿过星尾，视点从侧面移至身后"
+  },
+  {
+    "actor": "果核与裙摆",
+    "first": 1502,
+    "last": 1824,
+    "offset": 638,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "指尖松开，果核下落，裙身逐渐展开"
+  },
+  {
+    "actor": "指尖换景",
+    "first": 2086,
+    "last": 2254,
+    "offset": 961,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "手腕在放大的画面中连接两人"
+  },
+  {
+    "actor": "瓷片与旋舞",
+    "first": 2412,
+    "last": 2754,
+    "offset": 1130,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "杯子坠落，碎片两端延伸，俯视转至侧面"
+  },
+  {
+    "actor": "飞光与翼尖",
+    "first": 2912,
+    "last": 3107,
+    "offset": 1473,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "跟随离手的亮点，横向展开双翼"
+  },
+  {
+    "actor": "弧光",
+    "first": 3369,
+    "last": 3546,
+    "offset": 1669,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "沿弧面越过明暗分界，切入庭院"
+  },
+  {
+    "actor": "树下双人",
+    "first": 3651,
+    "last": 3984,
+    "offset": 1847,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "后退绕树，穿过两人之间，再向扇面推进"
+  },
+  {
+    "actor": "花瓣成舟",
+    "first": 4089,
+    "last": 4565,
+    "offset": 2181,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "追随花瓣，船体展开，绕过船首沿舷升起"
+  },
+  {
+    "actor": "船头与分界",
+    "first": 4618,
+    "last": 4796,
+    "offset": 2658,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "船头的曲线推近成黑白分界"
+  },
+  {
+    "actor": "笏板与人影",
+    "first": 4954,
+    "last": 5208,
+    "offset": 2837,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "跟随翻转，衣裙从顶端展开"
+  },
+  {
+    "actor": "掌中火",
+    "first": 5418,
+    "last": 5643,
+    "offset": 3092,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "火焰升起，手掌换位，第二个人转入"
+  },
+  {
+    "actor": "双人与月面",
+    "first": 5644,
+    "last": 6010,
+    "offset": 3318,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "相向旋转，合掌，圆月接住画面"
+  },
+  {
+    "actor": "月台横移",
+    "first": 6168,
+    "last": 6415,
+    "offset": 3685,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "镜头沿月台越过前后两人"
+  },
+  {
+    "actor": "指尖与合奏",
+    "first": 6520,
+    "last": 6872,
+    "offset": 3933,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "从指尖推向月面，乐手分拍入场"
+  },
+  {
+    "actor": "前后接力",
+    "first": 6873,
+    "last": 7392,
+    "offset": 4286,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "从提琴移到小号和琴键，向纵深推进"
+  },
+  {
+    "actor": "四叶",
+    "first": 7393,
+    "last": 7721,
+    "offset": 4806,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "横向光束，向前挥臂，四片叶子分开飘落"
+  },
+  {
+    "actor": "穿过庭院",
+    "first": 7722,
+    "last": 8072,
+    "offset": 5135,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "越过扫帚和裙摆，视角转向另一位人物"
+  },
+  {
+    "actor": "眼中的世界",
+    "first": 8282,
+    "last": 8541,
+    "offset": 5486,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "双人向中心收合，眼睑打开，镜头进入瞳孔"
+  },
+  {
+    "actor": "折扇",
+    "first": 8699,
+    "last": 8953,
+    "offset": 5746,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "扇面合拢，沿扇骨转入背影"
+  },
+  {
+    "actor": "双人与翅膀",
+    "first": 9058,
+    "last": 9432,
+    "offset": 6001,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "从撩发转向两侧身影，身影之间展开双翼"
+  },
+  {
+    "actor": "笔与角",
+    "first": 9485,
+    "last": 9755,
+    "offset": 6376,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "笔尖离手旋转，对齐额前的角"
+  },
+  {
+    "actor": "最后一滴",
+    "first": 9860,
+    "last": 10225,
+    "offset": 6647,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "摇晃，挂壁，断开，镜头跟随空中的一滴"
+  },
+  {
+    "actor": "掌中人偶",
+    "first": 10330,
+    "last": 10543,
+    "offset": 7013,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "从手中落下，放大，落地起跑"
+  },
+  {
+    "actor": "伸手与花雨",
+    "first": 10596,
+    "last": 10960,
+    "offset": 7227,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "伸手，掠过镜头，俯冲，水花散成花瓣"
+  },
+  {
+    "actor": "花雨与伞",
+    "first": 10961,
+    "last": 11395,
+    "offset": 7592,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "花瓣让出人影，绕过伞面，沿手臂换景"
+  },
+  {
+    "actor": "绕肩",
+    "first": 11396,
+    "last": 11674,
+    "offset": 8027,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "从背后移向侧面，露出帽檐下的脸"
+  },
+  {
+    "actor": "水冠与灵梦",
+    "first": 11675,
+    "last": 12094,
+    "offset": 8306,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "沿弧线追随落珠，水冠上升，身影逐渐清晰"
+  },
+  {
+    "actor": "镜像",
+    "first": 12147,
+    "last": 12365,
+    "offset": 8726,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "推过肩头，拉开到上下相对的两人"
+  },
+  {
+    "actor": "两仪",
+    "first": 12418,
+    "last": 12867,
+    "offset": 8945,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "手臂接近，旋转合拢，圆点接回飞行"
+  },
+  {
+    "actor": "苹果归来",
+    "first": 12868,
+    "last": 13007,
+    "offset": 9395,
+    "source": "studio",
+    "left": "成片",
+    "right": "分色空间视角",
+    "note": "飞行掠过画面，苹果入手，拉回起点"
+  }
+]

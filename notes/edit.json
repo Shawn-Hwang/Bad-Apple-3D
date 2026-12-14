@@ -1,0 +1,380 @@
+[
+  {
+    "name": "01a   Double step",
+    "folder": "reprise/reimu",
+    "chapter": "reimu",
+    "channel": 2,
+    "first": 1,
+    "last": 210,
+    "take": 1
+  },
+  {
+    "name": "01b   Offering",
+    "folder": "apple",
+    "chapter": "offer",
+    "channel": 2,
+    "first": 211,
+    "last": 366,
+    "take": 211
+  },
+  {
+    "name": "02   Updraft",
+    "folder": "flights",
+    "chapter": "overture",
+    "channel": 2,
+    "first": 367,
+    "last": 444,
+    "take": 367
+  },
+  {
+    "name": "03a   First bite",
+    "folder": "apple",
+    "chapter": "bite",
+    "channel": 2,
+    "first": 445,
+    "last": 531,
+    "take": 445
+  },
+  {
+    "name": "03b   Night flight",
+    "folder": "flights",
+    "chapter": "overture",
+    "channel": 2,
+    "first": 532,
+    "last": 801,
+    "take": 532
+  },
+  {
+    "name": "04   A seed",
+    "folder": "flights",
+    "chapter": "overture",
+    "channel": 2,
+    "first": 802,
+    "last": 855,
+    "take": 802
+  },
+  {
+    "name": "05   Grimoire",
+    "folder": "reprise/book",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 856,
+    "last": 1090,
+    "take": 856
+  },
+  {
+    "name": "06   Hospitality",
+    "folder": "scarlet",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1091,
+    "last": 1230,
+    "take": 1091
+  },
+  {
+    "name": "07   Porcelain",
+    "folder": "scarlet",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1231,
+    "last": 1324,
+    "take": 1091
+  },
+  {
+    "name": "08   Acceleration",
+    "folder": "scarlet",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1325,
+    "last": 1480,
+    "take": 1091
+  },
+  {
+    "name": "09   Shooting star",
+    "folder": "scarlet",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1481,
+    "last": 1509,
+    "take": 1091
+  },
+  {
+    "name": "10   Crystal smile",
+    "folder": "scarlet",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1510,
+    "last": 1740,
+    "take": 1091
+  },
+  {
+    "name": "11   Half phantom",
+    "folder": "middle",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1741,
+    "last": 1883,
+    "take": 1741
+  },
+  {
+    "name": "12   Saigyou Ayakashi",
+    "folder": "middle",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1884,
+    "last": 1916,
+    "take": 1741
+  },
+  {
+    "name": "13   Ghost of spring",
+    "folder": "middle",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 1917,
+    "last": 2125,
+    "take": 1741
+  },
+  {
+    "name": "14   Crossing",
+    "folder": "middle",
+    "chapter": "scarlet",
+    "channel": 3,
+    "first": 2126,
+    "last": 2355,
+    "take": 1741
+  },
+  {
+    "name": "15   Scales",
+    "folder": "middle",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 2356,
+    "last": 2540,
+    "take": 2356
+  },
+  {
+    "name": "16   Phoenix",
+    "folder": "reprise/ember",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 2541,
+    "last": 2772,
+    "take": 2541
+  },
+  {
+    "name": "17   Two Histories",
+    "folder": "reprise/ember",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 2773,
+    "last": 2959,
+    "take": 2541
+  },
+  {
+    "name": "18   Moonrise",
+    "folder": "reprise/moon",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 2960,
+    "last": 3324,
+    "take": 2960
+  },
+  {
+    "name": "19   Prismriver",
+    "folder": "reprise/trio",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 3325,
+    "last": 3593,
+    "take": 3325
+  },
+  {
+    "name": "20   Rabbit Relay",
+    "folder": "middle",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 3594,
+    "last": 3752,
+    "take": 3594
+  },
+  {
+    "name": "21   Autumn Cascade",
+    "folder": "middle",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 3753,
+    "last": 3825,
+    "take": 3594
+  },
+  {
+    "name": "22   Sweeping Leaves",
+    "folder": "middle",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 3826,
+    "last": 3961,
+    "take": 3594
+  },
+  {
+    "name": "23   Mountain gods",
+    "folder": "middle",
+    "chapter": "lunar",
+    "channel": 4,
+    "first": 3962,
+    "last": 4200,
+    "take": 3594
+  },
+  {
+    "name": "24   Opening eye",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4201,
+    "last": 4263,
+    "take": 4201
+  },
+  {
+    "name": "25   Fan of the boundary",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4264,
+    "last": 4421,
+    "take": 4201
+  },
+  {
+    "name": "26   Cloud dancers",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4422,
+    "last": 4628,
+    "take": 4201
+  },
+  {
+    "name": "27   Counterpoint",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4629,
+    "last": 4654,
+    "take": 4201
+  },
+  {
+    "name": "28   Wind report",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4655,
+    "last": 4793,
+    "take": 4201
+  },
+  {
+    "name": "29   Spinning nib",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4794,
+    "last": 4831,
+    "take": 4201
+  },
+  {
+    "name": "30   Last drop from the gourd",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 4832,
+    "last": 5056,
+    "take": 4201
+  },
+  {
+    "name": "31   The doll",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5057,
+    "last": 5229,
+    "take": 4201
+  },
+  {
+    "name": "32   Headlong",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5230,
+    "last": 5417,
+    "take": 4201
+  },
+  {
+    "name": "33   Blossom wind",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5418,
+    "last": 5655,
+    "take": 4201
+  },
+  {
+    "name": "34   Arc of the harvest",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5656,
+    "last": 5879,
+    "take": 4201
+  },
+  {
+    "name": "35   Crown splash",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5880,
+    "last": 5984,
+    "take": 4201
+  },
+  {
+    "name": "36   Shrine maiden returns",
+    "folder": "closing",
+    "chapter": "autumn",
+    "channel": 5,
+    "first": 5985,
+    "last": 6105,
+    "take": 4201
+  },
+  {
+    "name": "37   Mirror",
+    "folder": "closing",
+    "chapter": "finale",
+    "channel": 6,
+    "first": 6106,
+    "last": 6284,
+    "take": 4201
+  },
+  {
+    "name": "38   Circulation",
+    "folder": "closing",
+    "chapter": "finale",
+    "channel": 6,
+    "first": 6285,
+    "last": 6411,
+    "take": 4201
+  },
+  {
+    "name": "39   Return flight",
+    "folder": "closing",
+    "chapter": "finale",
+    "channel": 6,
+    "first": 6412,
+    "last": 6465,
+    "take": 4201
+  },
+  {
+    "name": "40   Reprise",
+    "folder": "closing",
+    "chapter": "finale",
+    "channel": 6,
+    "first": 6466,
+    "last": 6573,
+    "take": 4201
+  }
+]

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bad Apple!! · v8 审片</title>
+<style>
+:root{color-scheme:dark;--paper:#10151c;--line:#2a3744;--mint:#87ebd1;--ink:#f0f5f8;--dim:#adbdcb;--gold:#ffca86}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,"Noto Sans CJK SC",sans-serif;margin:0}
+main{max-width:1920px;margin:auto;padding:18px 2.5vw}
+h1,h2,p{margin:0}
+h1{font-size:24px;letter-spacing:-.7px;font-style:italic}
+h1 i{display:inline-block;color:#142027;background:var(--gold);border-radius:4px;font:700 15px/1.4 system-ui;margin-left:12px;padding:1px 8px;vertical-align:3px;letter-spacing:.2px}
+nav,header,.row,footer,.switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+header,.row,footer{justify-content:space-between}
+header{padding:0 0 16px}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{border:1px solid var(--line);background:#18232e;padding:6px 13px;border-radius:7px;transition:background .12s}
+a{color:var(--mint);text-decoration:none}
+a:hover{text-decoration:underline}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button:hover{background:#233747}
+button[aria-pressed=true]{background:var(--mint);color:#0a1a21;border-color:var(--mint)}
+#language{gap:0}
+#language button{font-size:14px;border-radius:0;background:transparent;color:var(--dim)}
+#language button:first-child{border-radius:7px 0 0 7px}
+#language button:last-child{border-radius:0 7px 7px 0}
+#language button[aria-pressed=true]{background:#273747;border-color:#44576a;color:var(--ink)}
+#language button:hover{background:#30414f}
+section{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,24vw,350px);gap:20px}
+article{min-width:0}
+video{display:block;width:100%;height:clamp(350px,calc(100vh - 240px),1000px);height:clamp(350px,calc(100dvh - 240px),1000px);object-fit:contain;background:black;border-radius:5px}
+.row{margin-top:13px;min-height:30px}
+output,small,time,.num{font:14px/1.45 ui-monospace,monospace;font-variant-numeric:tabular-nums}
+output{color:var(--gold);white-space:pre}
+h2{font-size:16px;font-weight:570}
+aside{display:flex;flex-direction:column;min-height:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+aside .row{margin:0;padding:12px 14px;border-bottom:1px solid var(--line)}
+#shots{overflow:auto;flex:auto;height:0;scrollbar-width:thin;scrollbar-color:#3b5260 transparent}
+#shots button{width:100%;background:none;text-align:left;display:grid;align-items:center;grid-template-columns:30px 1fr auto;gap:2px;border:0;border-radius:0;padding:11px 13px;font-size:14px}
+#shots button:hover{background:#1d2936}
+#shots button[aria-pressed=true]{background:#183335;color:var(--mint);box-shadow:inset 3px 0 var(--mint)}
+#shots button em{font-style:normal;grid-column:2/4;color:var(--dim);font-size:13px}
+#shots.guides button{border-bottom:1px solid var(--line);padding-block:16px}
+#shots.guides button .name{font-weight:600;font-size:15px}
+#scene{white-space:pre}
+.num{color:var(--mint);font-size:13px}
+small,time{color:var(--dim);font-size:13px}
+footer{padding:12px 0 0;margin-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+#desc{flex:1;min-width:250px}
+#detail{color:var(--gold);margin-right:8px}
+@media(max-width:1080px){
+ main{padding:14px 2vw}section{gap:14px}button{padding:6px 10px;font-size:14px}
+}
+@media(max-width:900px){
+ section{display:flex;flex-direction:column;gap:14px}
+ video{height:clamp(230px,min(73vw,58vh),620px)}
+ main[data-view="1"] video{height:min(115vw,62vh)}
+ main[data-view="2"] video{height:min(48vw,62vh)}
+ #shots{height:auto;max-height:252px;display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr))}
+ main{padding:13px}
+ #shots.guides{max-height:none}#shots.guides button{padding-block:8px}
+ #mode{order:3;flex-basis:100%}
+ header{padding-bottom:12px}
+}
+@media(max-width:560px){
+ h1{font-size:21px}h2{font-size:15px}
+ button,#language button{font-size:13px;padding:6px 8px}
+ aside .row{padding:8px 12px}#shots{max-height:214px}
+ #mode button{flex:auto}
+ #scene{display:none}
+ #actions{gap:5px}
+ #actions button{font-size:12px}
+ #desc{min-width:100%}
+}
+@media(max-width:375px){main{padding:10px}#mode{gap:4px}#mode button{padding:6px}}
+</style>
+</head>
+<body>
+<main id="guide">
+<header>
+<h1>Bad Apple!!<i>V8</i></h1>
+<nav id="mode" aria-label="影片"><button aria-pressed="true">正片</button><button>三板对照</button><button>转场与运镜</button></nav>
+<nav id="language" aria-label="语言"><button lang="zh-CN" aria-pressed="true">中文</button><button lang="en">English</button></nav>
+</header>
+<section>
+<article>
+<video poster="Poster.png" id="screen" controls playsinline preload="metadata" src="Bad_Apple_3D_v8.mp4" aria-label="Bad Apple!!"></video>
+<div class="row"><h2 id="current">正片</h2><small id="scene"></small><output id="clock"></output></div>
+<div class="row">
+<nav id="actions" aria-label="播放控制"><button id="back">← 上一帧</button><button id="play">播放</button><button id="next">下一帧 →</button><button id="loop" aria-pressed="false">循环本段</button></nav>
+<nav id="speed" aria-label="播放速度"><button data-r=".25">0.25×</button><button data-r=".5">0.5×</button><button aria-pressed="true" data-r="1">1×</button></nav>
+</div>
+</article>
+<aside><div class="row"><h2 id="listTitle">本轮精修</h2><small id="totals">01 — 04</small></div><div id="shots"></div></aside>
+</section>
+<footer>
+<span id="desc"></span>
+<nav id="links"><a id="detail" target="_blank" rel="noopener" hidden>局部对照 ↗</a>
+<a id="filmLink" href="Bad_Apple_3D_v8.mp4">正片</a> · <a id="compareLink" href="Compare_v8_ZH.mp4">三板</a> · <a id="proofLink" href="3D_Verification_v8_ZH.mp4">验证</a></nav>
+</footer>
+</main>
+<script>
+'use strict'
+const guide=__GUIDE__
+const copy={
+ ZH:{
+  title:'审片',labels:['正片','三板对照','转场与运镜'],links:['正片','三板','验证'],
+  list:['本轮精修','转场与空间运镜'],buttons:['← 上一帧','播放','下一帧 →','循环本段','局部对照 ↗'],
+  pause:'暂停',aria:['影片','语言','播放控制','播放速度','打开视频'],keys:['左方向键','空格','右方向键'],frame:'帧',
+  notes:['方向键逐帧查看，空格播放或暂停。切换三板或语言时保留当前位置。','上方是成片，左下是原片，右下是同一时刻的 Blender 灰模。','左边是成片，右边是独立机位下的分色模型。帧号与时间对应正片。'],
+  error:'无法播放，请将审片页与五份 MP4 放在同一目录。'
+ },
+ EN:{
+  title:'Review',labels:['Film','Comparison','3D Verification'],links:['Film','Comparison','Verification'],
+  list:['V8 refinements','Transitions and camera moves'],buttons:['← Back','Play','Next →','Loop clip','Close-up ↗'],
+  pause:'Pause',aria:['Video','Language','Playback controls','Playback speed','Open video'],keys:['Left arrow','Space','Right arrow'],frame:'F',
+  notes:['Use the arrow keys to step through frames and Space to play or pause. Switching languages keeps your place.','The film is above the original on the left and the matching Blender clay view on the right.','The film is on the left. A second camera shows the color-coded model on the right. The clock follows the film.'],
+  error:'Unable to play this video. Keep all five MP4 files beside the review page.'
+ }
+}
+let mode=0, lang='ZH', rate=1, selected=-1, loop=false, pending=false, last=-2, lastFrame=-1
+const strings=()=>copy[lang]
+const track=()=>guide.tracks[lang]
+const ranges=()=>mode===2?track().chapters:track().cues
+const ids=guide.tracks.ZH.chapters.flatMap(([a,b])=>Array.from({length:b-a+1},(_,i)=>a+i))
+const pad=(n,len=2)=>String(n).padStart(len,'0')
+const timecode=t=>{
+ const ms=Math.round(t*1000)
+ return pad(Math.floor(ms/60000))+':'+((ms%60000)/1000).toFixed(3).padStart(6,'0')
+}
+const maxIndex=()=>mode===2?ids.length-1:guide.cuts.at(-1)[0]-1
+const bias=()=>mode===2?0:.033
+const clamp=n=>Math.max(0,Math.min(n,maxIndex()))
+const index=()=>clamp(Math.floor(((v.currentTime||0)-bias())*60+.0001))
+const frame=()=>mode===2?ids[index()]:index()+1
+function nearest(d){
+ if(mode!==2)return d-1
+ let lo=0,hi=ids.length-1
+ while(lo<hi){const mid=(lo+hi)>>1;if(ids[mid]<d)lo=mid+1;else hi=mid}
+ return lo>0&&d-ids[lo-1]<=ids[lo]-d?lo-1:lo
+}
+const seekIndex=i=>{v.currentTime=bias()+(clamp(i)+.25)/60}
+const seek=d=>seekIndex(nearest(d))
+const available=i=>i>=0&&i<ranges().length
+const contains=(i,d)=>available(i)&&d>=ranges()[i][0]&&d<=ranges()[i][1]
+const match=d=>ranges().findIndex((_,i)=>contains(i,d))
+const active=d=>contains(selected,d)?selected:match(d)
+function bookmark(hash){
+ const key=/^#(?:(en|zh)-)?(?:(film|compare|proof)-)?([0-9]{1,2})$/.exec(hash)
+ if(!key)return null
+ const which=key[2]?['film','compare','proof'].indexOf(key[2]):0
+ const at=Number(key[3])-1
+ const locale=key[1]?key[1].toUpperCase():'ZH'
+ const source=guide.tracks[locale]
+ return at>=0&&at<(which===2?source.chapters.length:source.cues.length)?[which,at,locale]:null
+}
+const $=id=>document.getElementById(id),v=$('screen')
+function press(id,item){for(const b of $(id).children)b.setAttribute('aria-pressed',b===item)}
+function resume(){v.play().catch(()=>{})}
+function play(){if(!pending){if(v.paused)resume();else v.pause()}}
+function step(n){if(pending)return;v.pause();seekIndex(index()+n)}
+function choose(i){
+ if(pending||!available(i))return
+ selected=i
+ seek(ranges()[i][0])
+}
+function content(){
+ const s=strings()
+ document.documentElement.lang=lang==='ZH'?'zh-CN':'en'
+ document.title='Bad Apple!! · v8 '+s.title
+ $('guide').dataset.view=mode
+ Array.from($('mode').children).forEach((b,i)=>b.textContent=s.labels[i])
+ press('mode',$('mode').children[mode])
+ press('language',$('language').children[lang==='ZH'?0:1])
+ const controlIds=['back','play','next','loop','detail']
+ controlIds.forEach((id,i)=>{$(id).textContent=s.buttons[i];if(i<3)$(id).title=s.keys[i]})
+ if(!v.paused)$('play').textContent=s.pause
+ const linkIds=['filmLink','compareLink','proofLink']
+ linkIds.forEach((id,i)=>{$(id).textContent=s.links[i];$(id).href=track().files[i]})
+ const groups=['mode','language','actions','speed','links']
+ groups.forEach((id,i)=>$(id).setAttribute('aria-label',s.aria[i]))
+ v.setAttribute('aria-label','Bad Apple!! · '+s.labels[mode])
+ $('desc').textContent=s.notes[mode]
+ $('current').textContent=s.labels[mode]
+ $('detail').hidden=true
+ $('listTitle').textContent=s.list[mode===2?1:0]
+ $('totals').textContent='01 — '+pad(ranges().length)
+ $('shots').className=mode===2?'':'guides'
+ $('shots').replaceChildren()
+ ranges().forEach(([a,b,title,note,offset],i)=>{
+  const button=document.createElement('button')
+  const [name,extra]=title.split(' · ')
+  const text=(tag,cls,value)=>{const node=document.createElement(tag);node.className=cls;node.textContent=value;button.append(node)}
+  text('span','num',pad(i+1))
+  text('span','name',name)
+  const mmss=t=>timecode(Math.round(t)).slice(0,5)
+  text('time','',mode===2?timecode(offset/60).slice(0,5):mmss((a-1)/60+.033)+' – '+mmss(b/60+.033))
+  if(extra)text('em','',extra)
+  button.title=(note?note+'  ':'')+s.frame+' '+a+' – '+b
+  button.onclick=()=>choose(i)
+  $('shots').append(button)
+ })
+ last=-2;lastFrame=-1
+}
+function change(k,target=-1,locale=lang){
+ if(pending)return
+ if(k===mode&&locale===lang){if(target>=0)choose(target);return}
+ const d=frame(),playing=!v.paused,previous=mode,current=active(d)
+ const sameFilm=k===0&&previous===0
+ pending=!sameFilm;mode=k;lang=locale
+ const actual=mode===2?ids[nearest(d)]:d
+ selected=target>=0?target:(previous===2)===(mode===2)&&contains(current,actual)?current:match(actual)
+ if(selected<0){loop=false;$('loop').setAttribute('aria-pressed','false')}
+ content()
+ if(sameFilm){if(target>=0)choose(target);return}
+ v.onloadedmetadata=()=>{
+   v.onloadedmetadata=null
+   seek(target>=0?ranges()[target][0]:d)
+   v.playbackRate=rate;pending=false
+   if(playing)resume()
+ }
+ v.src=track().files[k]
+}
+function draw(){
+ if(!pending){
+  const d=frame(),j=active(d)
+  if(lastFrame!==d){
+   const cut=guide.cuts.find(c=>c[0]>=d)
+   if(cut)$('scene').textContent='Blender   '+cut[1]+'  '+cut[lang==='ZH'?2:3]
+   $('clock').textContent=strings().frame+' '+pad(d,5)+'   '+timecode((d-1)/60+.033)
+   lastFrame=d
+  }
+  if(j!==last){
+   last=j
+   $('current').textContent=j<0?strings().labels[mode]:pad(j+1)+'　'+ranges()[j][2].split(' · ')[0]
+   const detail=mode===2?null:guide.details[j]
+   $('detail').hidden=!detail
+   if(detail)$('detail').href=detail
+   $('desc').textContent=mode===2&&j>=0?ranges()[j][3]:strings().notes[mode]
+   const b=$('shots').children[j]
+   press('shots',b)
+   if(b&&!$('shots').matches(':hover')&&!$('shots').contains(document.activeElement)){
+     const box=$('shots').getBoundingClientRect(),r=b.getBoundingClientRect()
+     if(r.top<box.top||r.bottom>box.bottom)$('shots').scrollTop+=r.top-box.top-box.height*.25
+   }
+  }
+  if(loop&&!v.paused&&!v.seeking&&!contains(selected,d))seek(ranges()[selected][0])
+ }
+ requestAnimationFrame(draw)
+}
+function jump(){
+ const mark=bookmark(location.hash)
+ if(mark)change(...mark)
+}
+content()
+Array.from($('mode').children).forEach((b,k)=>b.onclick=()=>change(k))
+Array.from($('language').children).forEach((b,i)=>b.onclick=()=>change(mode,-1,i===0?'ZH':'EN'))
+for(const b of $('speed').children)b.onclick=()=>{press('speed',b);rate=Number(b.dataset.r);v.playbackRate=rate}
+$('back').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('play').onclick=play
+$('loop').onclick=()=>{
+ if(pending)return
+ loop=!loop;$('loop').setAttribute('aria-pressed',loop)
+ if(loop){
+  selected=active(frame())
+  if(selected<0){selected=ranges().findIndex(([a,b])=>a>=frame());if(selected<0)selected=0}
+  seek(ranges()[selected][0])
+ }
+}
+const clearPoster=()=>v.removeAttribute('poster')
+v.onplay=()=>{clearPoster();$('play').textContent=strings().pause}
+v.onseeking=clearPoster
+v.onpause=()=>{$('play').textContent=strings().buttons[1]}
+v.onended=()=>{if(loop){seek(ranges()[selected][0]);resume()}}
+v.onerror=()=>{pending=false;$('desc').textContent=strings().error}
+document.onkeydown=e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target===v)return
+ if(['ArrowLeft','ArrowRight','Space'].includes(e.code)){
+  e.preventDefault()
+  if(e.code==='Space')play();else step(e.code==='ArrowLeft'?-1:1)
+ }
+}
+const initial=bookmark(location.hash)
+if(initial&&(v.readyState||initial[0]!==0))jump()
+else if(initial)v.addEventListener('loadedmetadata',jump,{once:true})
+window.addEventListener('hashchange',jump)
+draw()
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN" data-edit="public">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Bad Apple!! in 3D — 三维动画重制</title>
+<meta name="description" content="Explore a Blender recreation of Bad Apple!! through the full animation, 32 alternate camera views, 11 production stages and 21 bilingual prompts.">
+<meta property="og:title" content="Bad Apple!! in 3D">
+<meta property="og:description" content="A silhouette film built from scratch in Blender. Watch the film, step outside the camera and explore the project.">
+<meta property="og:type" content="website">
+<link rel="icon" href="site/apple.svg">
+<link rel="stylesheet" href="site/style.css">
+<script defer src="site/config.js"></script>
+<script defer src="site/data.js"></script>
+<script defer src="site/app.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.8a1 1 0 0 1 1.5-.88l14 8.2a1 1 0 0 1 0 1.76l-14 8.2A1 1 0 0 1 6 20.2Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 1.7 21.1 7v10L12 22.3 2.9 17V7Z M3 7l9 5.2L21 7M12 12.2v10"/></symbol>
+ <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+ <symbol id="i-out" viewBox="0 0 24 24"><path d="M5 19 19 5H6m13 0v13"/></symbol>
+ <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m-14 0L19 5"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+ <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2h1"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+ <symbol id="i-slide" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+</svg>
+<a class="skip" href="#main" data-en="Skip to content">跳至内容</a>
+<header>
+ <div class="wrap bar">
+  <a class="wordmark" href="#top"><img src="site/apple.svg" width="31" height="34" alt="">Bad Apple!!</a>
+  <nav id="nav" aria-label="Navigation">
+   <a href="#top" data-en="Overview">项目概览</a>
+   <a href="#studio" data-en="Camera studies">镜头拆解</a>
+   <a href="#evolution" data-en="Evolution">版本演进</a>
+   <a href="#prompts" data-en="Prompts">提示词</a>
+  </nav>
+  <div class="utilities">
+   <button id="lang" aria-label="Switch to English"><svg><use href="#i-globe"/></svg><span>EN</span></button>
+   <a class="btn black small" href="#download"><svg><use href="#i-download"/></svg><span data-en="Downloads">下载工程</span></a>
+   <button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<main id="main">
+ <section id="hero">
+  <div class="wrap stage">
+   <div class="headline">
+    <div class="eyebrow"><i></i>TOUHOU PROJECT <em>/</em> FAN ANIMATION</div>
+    <h1><span>Bad Apple!!</span> <strong><b>in 3D</b></strong></h1>
+    <p data-en="A silhouette film recreated from scratch in Blender, directed through 21 prompts with AI assistance.">用 Blender 从零重制《Bad Apple!!》剪影动画。<br>从 21 条提示词看人和 AI 如何一起完成这部短片。</p>
+    <div class="actions">
+     <button class="btn black" data-film="film"><svg><use href="#i-play"/></svg><span data-en="Play film">播放正片</span><time>03:39</time></button>
+     <a class="btn line" href="#studio"><svg><use href="#i-cube"/></svg><span data-en="Explore 3D">三维拆解</span></a>
+    </div>
+    <div class="spec"><span>BLENDER 4.5</span><i></i><span>1440 × 1080</span><i></i><span>60 FPS</span><i></i><span>V8</span></div>
+   </div>
+   <div class="art">
+    <div class="orbit"><i></i><i></i><i></i><i></i></div>
+    <img fetchpriority="high" width="1402" height="1122" src="site/media/key-art.png" alt="灵梦托着红苹果，发带与衣袖上浮现三维网格" data-alt="Reimu holding a red apple, with wireframe details across her bow and sleeves">
+   </div>
+  </div>
+ </section>
+ <section class="filmstrip" aria-label="Film timeline">
+  <div id="stills"></div>
+  <button class="scroll prev" aria-label="Previous frames"><svg><use href="#i-prev"/></svg></button>
+  <button class="scroll next" aria-label="Next frames"><svg><use href="#i-next"/></svg></button>
+ </section>
+ <section id="studio" class="wrap block">
+  <div class="topline"><div><div class="chapter">01 <i></i> CAMERA STUDIES</div>
+   <h2 data-en="Beyond the silhouette">剪影背后的三维空间</h2></div>
+   <button class="link" data-film="compare"><span data-en="Compare with the original">对照原片</span><svg><use href="#i-arrow"/></svg></button>
+  </div>
+  <div class="monitor">
+   <div class="rail mono"><span data-en="Final film">成片视角</span><span data-en="Alternate camera">分色空间视角</span></div>
+   <div id="studybox"><video id="study" preload="none" playsinline muted controls poster="site/media/still/camera.webp" src="site/media/study.webm"></video>
+    <button class="bigplay" id="studyPlay" aria-label="Play 3D"><svg><use href="#i-play"/></svg></button>
+   </div>
+   <div class="readout">
+    <select id="scenes" aria-label="Camera studies"></select>
+    <p id="caption"></p>
+    <div class="steps"><button id="shot" class="shot"></button><button id="prev" aria-label="Previous"><svg><use href="#i-prev"/></svg></button><button id="next" aria-label="Next"><svg><use href="#i-next"/></svg></button></div>
+   </div>
+  </div>
+  <div class="under"><div id="highlights"></div><button class="link" data-film="study"><span data-en="Watch the reel">观看验证片</span><svg><use href="#i-out"/></svg></button></div>
+ </section>
+ <section id="evolution">
+  <div class="wrap block">
+   <div class="topline"><div><div class="chapter">02 <i></i> EVOLUTION</div><h2 data-en="From first cut to v8">从初版到 v8</h2></div>
+    <button class="link" data-doc="history"><span data-en="Production notes">制作手记</span><svg><use href="#i-arrow"/></svg></button>
+   </div>
+   <div class="versions" id="versions"></div>
+   <div class="pair">
+    <div id="split">
+     <img id="after" loading="lazy" alt="">
+     <img id="before" loading="lazy" alt="">
+     <span id="beforeTag"></span><span id="afterTag"></span>
+     <div id="handle"><svg><use href="#i-slide"/></svg></div>
+     <input type="range" id="slider" min="0" max="100" value="50" aria-label="Compare versions">
+    </div>
+    <div id="changes">
+     <div class="eyebrow"><i></i><span id="when"></span></div>
+     <h3 id="changeTitle"></h3><p id="changeNote"></p>
+     <button class="btn black" id="jump"><svg><use href="#i-play"/></svg><span data-en="Watch in v8">在正片中观看</span></button>
+     <a class="link" id="related" href="#prompts"><span data-en="Read the prompt">当时的提示词</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="wrap block" id="prompts">
+  <div class="topline"><div><div class="chapter">03 <i></i> PROMPT ARCHIVE</div><h2 data-en="21 production prompts">21 条制作提示词</h2></div>
+   <label class="search"><svg><use href="#i-search"/></svg><input type="search" id="search" aria-label="Search prompts" placeholder="搜索版本或关键词"></label>
+  </div>
+  <div class="library">
+   <div id="promptList"></div>
+   <article id="reader">
+    <div class="paper"><span id="paperID" class="mono"></span><button id="copy" class="link"><svg><use href="#i-copy"/></svg><span data-en="Copy">复制</span></button></div>
+    <div id="paperText" tabindex="0"><h3 id="promptTitle"></h3><div id="promptBody"></div></div>
+   </article>
+  </div>
+  <div class="legend"><span data-en="Translated from the original Chinese. Paths and image attachments are omitted.">收录中文原文与英文译文，已省略私人路径和图片附件。</span><span id="resultCount" class="mono"></span></div>
+ </section>
+ <section id="download">
+  <div class="wrap block">
+   <div><div class="chapter">04 <i></i> PROJECT FILES</div><h2 data-en="Open in Blender">下载工程</h2>
+    <p id="downloadNote"></p>
+    <div class="guides">
+     <button class="link" data-doc="render"><span data-en="Rendering guide">渲染指南</span><svg><use href="#i-out"/></svg></button>
+     <button class="link" data-doc="checks"><span data-en="Validation">验证记录</span><svg><use href="#i-out"/></svg></button>
+     <a class="link" id="repo" hidden href="#"><span>GitHub</span><svg><use href="#i-out"/></svg></a>
+    </div>
+   </div>
+   <div id="downloads"></div>
+  </div>
+ </section>
+</main>
+<footer class="wrap"><a class="wordmark" href="#top"><img src="site/apple.svg" width="25" height="28" alt="">Bad Apple!!</a>
+ <button class="link" data-doc="scope" data-en="Credits &amp; scope">项目范围与署名</button>
+ <button class="link" data-doc="art" data-en="Key art prompt">主视觉提示词</button>
+ <a class="link" href="#top"><span data-en="Back to top">返回顶部</span><svg><use href="#i-up"/></svg></a>
+</footer>
+<dialog id="cinema">
+ <div class="filmTop"><div id="tabs"><button data-film="film" data-en="Film">正片</button><button data-film="compare" data-en="Comparison">原片对照</button><button data-film="study" data-en="3D study">三维验证</button></div>
+ <button class="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
+ <div id="screen"></div><div id="quality"></div>
+</dialog>
+<dialog id="guide"><div class="paper"><span class="mono">BAD APPLE!! &nbsp; / &nbsp; V8</span><button class="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><article id="doc"></article></dialog>
+<div id="toast" role="status"></div>
+<noscript>请启用 JavaScript 查看影片和项目档案。 Enable JavaScript for playback and the project archive.</noscript>
+</body>
+</html>

@@ -1,0 +1,178 @@
+[
+  {
+    "version": "v1",
+    "before": "v1",
+    "after": "v8",
+    "time": 17.9,
+    "a": "v1-a.webp",
+    "b": "v1-b.webp",
+    "title": {
+      "zh": "第一版与最终版",
+      "en": "First cut to final"
+    },
+    "note": {
+      "zh": "看看魔理沙手中的苹果、帽檐和被风吹开的发梢。",
+      "en": "Look at the apple in Marisa’s hand, the brim of her hat and the wisps of hair trailing behind her."
+    }
+  },
+  {
+    "version": "v2",
+    "before": "v1",
+    "after": "v2",
+    "time": 28.667,
+    "a": "v2-a.webp",
+    "b": "v2-b.webp",
+    "title": {
+      "zh": "从果核到人形",
+      "en": "Apple core to figure"
+    },
+    "note": {
+      "zh": "果核收窄的中段接上后仰的躯干，下端分出裙摆和双脚。",
+      "en": "The narrow middle of the core follows the curve of the figure’s back. The skirt and feet emerge at the base."
+    }
+  },
+  {
+    "version": "v3",
+    "before": "v2",
+    "after": "v3",
+    "time": 72.9,
+    "a": "v3-a.webp",
+    "b": "v3-b.webp",
+    "title": {
+      "zh": "从花瓣到船",
+      "en": "Petal to boat"
+    },
+    "note": {
+      "zh": "镜头绕过船头，船身重新转到侧面。比较船舷的倾角和船上人物的姿势。",
+      "en": "As the camera passes the bow, the boat comes back into profile. Compare the angle of the hull and the stance of the figure on deck."
+    }
+  },
+  {
+    "version": "v4",
+    "before": "v3",
+    "after": "v4",
+    "time": 38,
+    "a": "v4-a.webp",
+    "b": "v4-b.webp",
+    "title": {
+      "zh": "双翼随重心摆动",
+      "en": "A shift in weight"
+    },
+    "note": {
+      "zh": "顺着头上的蝴蝶结看到肩膀，再比较左右翼尖的高度差。",
+      "en": "Follow the bow down to the shoulders, then compare the height of the two wingtips."
+    }
+  },
+  {
+    "version": "v5",
+    "before": "v4",
+    "after": "v5",
+    "time": 13.533,
+    "a": "v5-a.webp",
+    "b": "v5-b.webp",
+    "title": {
+      "zh": "每秒 60 帧的苹果",
+      "en": "The apple at 60 fps"
+    },
+    "note": {
+      "zh": "看果梗指向哪边。v5 按每秒 60 帧重新计算了苹果的旋转。",
+      "en": "The stem reveals how far the apple has turned. In v5 the rotation is calculated at 60 frames per second."
+    }
+  },
+  {
+    "version": "v5.1",
+    "before": "v5",
+    "after": "v5.1",
+    "time": 5.233,
+    "a": "v5.1-a.webp",
+    "b": "v5.1-b.webp",
+    "title": {
+      "zh": "灵梦的第二次下沉",
+      "en": "Reimu’s second dip"
+    },
+    "note": {
+      "zh": "灵梦在换脚前又压低了一次重心。看发结、腰和袖口分别偏向哪里。",
+      "en": "Reimu dips twice before shifting her weight to the other foot. Look at the tilt of the bow, waist and cuffs."
+    }
+  },
+  {
+    "version": "v5.2",
+    "before": "v5",
+    "after": "v5.2",
+    "time": 9.817,
+    "a": "v5.2-a.webp",
+    "b": "v5.2-b.webp",
+    "title": {
+      "zh": "咬下前的犹豫",
+      "en": "A moment of hesitation"
+    },
+    "note": {
+      "zh": "灵梦把苹果托到唇边。手指沿着果皮弯曲，唇与苹果之间仍留着一线光。",
+      "en": "Reimu hesitates. Her fingers curl around the apple as a sliver of light separates the fruit from her lips."
+    }
+  },
+  {
+    "version": "v5.3",
+    "before": "v5",
+    "after": "v5.3",
+    "time": 113.317,
+    "a": "v5.3-a.webp",
+    "b": "v5.3-b.webp",
+    "title": {
+      "zh": "合奏的起伏",
+      "en": "The trumpet lifts"
+    },
+    "note": {
+      "zh": "看中间小号手抬高的喇叭口，再看右边琴弓的位置。",
+      "en": "Look at the raised bell of the trumpet in the middle and the position of the violin bow on the right."
+    }
+  },
+  {
+    "version": "v6",
+    "before": "v5.3",
+    "after": "v6",
+    "time": 45.233,
+    "a": "v6-a.webp",
+    "b": "v6-b.webp",
+    "title": {
+      "zh": "碎片伸出双臂",
+      "en": "A shard becomes a dancer"
+    },
+    "note": {
+      "zh": "碎片的两个尖角伸成双臂。俯视旋转的人物，能看到手掌后方一层层的残影。",
+      "en": "The shard’s two tips extend into arms. From above, you can see the trail left by each hand as the dancer spins."
+    }
+  },
+  {
+    "version": "v7",
+    "before": "v6",
+    "after": "v7",
+    "time": 166.533,
+    "a": "v7-a.webp",
+    "b": "v7-b.webp",
+    "title": {
+      "zh": "最后一滴",
+      "en": "The last drop"
+    },
+    "note": {
+      "zh": "留意葫芦口和嘴之间的空隙，再看她仰头时两只角的轮廓。",
+      "en": "Compare the gap between the spout and the lips, then the two horns framing the upturned head."
+    }
+  },
+  {
+    "version": "v8",
+    "before": "v7",
+    "after": "v8",
+    "time": 209.517,
+    "a": "v8-a.webp",
+    "b": "v8-b.webp",
+    "title": {
+      "zh": "双手化为太极",
+      "en": "Hands into yin and yang"
+    },
+    "note": {
+      "zh": "拇指扣住掌缘，留下两个三角形的空隙，随后逐渐转圆。",
+      "en": "Each thumb meets the palm. The two triangular openings round out as the hands turn."
+    }
+  }
+]
