@@ -374,3 +374,21 @@ dialog::backdrop{background:#09090bcf;backdrop-filter:blur(7px)}
  .readout select{grid-column:1/-1}
  .readout p{grid-row:3}
 }
+/* Optional local soundtrack. Off-site links stay outside the native player. */
+#quality:empty{display:none}
+.watchOptions,.soundtrack{display:flex;align-items:center;flex-wrap:wrap;gap:9px 17px}
+.watchOptions{padding:11px 22px;color:#d1d1d8;min-height:49px;font-size:13px;line-height:1.6}
+#inlineOptions{border-top:1px solid #ffffff22;padding-inline:28px}
+.watchBili,.soundtrack button{font-weight:600;color:white;min-height:28px;line-height:28px}
+.watchBili{margin-left:auto;white-space:nowrap}
+.soundtrack button:hover,.watchBili:hover{color:#ff888e;text-decoration:underline}
+.soundtrack .removeTrack{color:#c6c6d0;font-weight:400}
+.soundtrack input[type=range]{width:82px;accent-color:#ff4053;cursor:pointer}
+#cinema:has(.watchOptions:not([hidden])) #screen video{max-height:calc(90dvh - 133px)}
+#cinema[data-film=compare] #quality{overflow-wrap:anywhere}
+@media(max-width:700px){
+  .watchOptions,#inlineOptions{font-size:12px;padding:9px 13px;gap:5px 12px}
+  .soundtrack{gap:5px 10px}
+  .soundtrack input[type=range]{width:64px}
+  #cinema:has(.watchOptions:not([hidden])) #screen video{max-height:calc(90dvh - 160px)}
+}

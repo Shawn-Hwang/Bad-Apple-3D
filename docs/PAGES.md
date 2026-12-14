@@ -4,7 +4,12 @@
 
 ## 在线播放
 
-[中文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)使用 B 站分 P 播放器，[英文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)使用 YouTube。P1 为正片，P2 为三板对照，P3 为转场与三维运镜。只有点击相应视频后，浏览器才会加载第三方播放器。弹窗下方可以直达原站，或切换到备用版。镜头拆解区的 32 段双机位画面仍由本站提供，可逐段定位。
+[中文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)默认静音，P1、P2、P3 各有直达 B 站的链接，站内不加载 B 站播放器。[英文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)在点击播放后加载 YouTube。
+
+- **P1 正片、P3 分色双机位与镜头拆解区**均可在中文页选择本地音轨。建议使用与原片起点一致的 3 分 39 秒完整配乐。P3 和镜头拆解区会按 32 章的切点自动重排，也可直接使用已剪好的约 159 秒 P3 音轨。
+- **P2 原片对照**可选择本地原片，与 v8 同步并排播放。要同时看成片、原片和 Blender 灰模，请打开 P2 的 B 站链接。
+
+音轨支持 MP3、M4A、WAV，具体取决于浏览器。可随时调整音量、更换或移除音轨。所选文件仅在浏览器内处理，刷新页面后需重新选择。
 
 ## 本地查看
 
@@ -18,7 +23,7 @@
 2. 按 [GitHub Pages 的发布来源设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)在仓库的 **Settings → Pages** 选择 **Deploy from a branch**，选择存有网站的分支（例如 `main`）和 `/docs` 后保存。
 3. 默认的项目地址 `https://用户名.github.io/仓库名/` 会自动提供仓库和下载链接。使用自定义域名时，在 [config.js](site/config.js) 的 `repository` 字段填入 `用户名/仓库名`。
 4. 在 [GitHub Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) 发布 `v8.0` 标签，为该版本添加三个同名附件 `Bad-Apple-3D-v8.0.zip`、`Bad_Apple_Master.blend`、`SHA256SUMS.txt`。源码快照用 GitHub 根据标签生成的 ZIP。缺少标签或附件时，相应的下载链接不能使用。
-5. 修改 [config.js](site/config.js) 中的 `film`、`compare`、`study` 即可更换视频。中文优先使用 `bilibili` 中的 BV 号和从 1 开始的分 P 序号，单独投稿填 1。可按语言设置 `youtube` 中的 11 位视频 ID。未配置的入口使用静音预览或本地原片选择器。
+5. 在 [config.js](site/config.js) 中按 `film`、`compare`、`study` 设置三个入口。中文外链使用 `bilibili` 中的 BV 号和从 1 开始的分 P 序号，英文播放器使用 `youtube` 中的 11 位视频 ID。
 6. 部署后到实际网址试播，核对四个下载链接。在两个 README 中填入正式项目地址。
 
 ## 直接分享某一处
@@ -34,11 +39,15 @@
 
 ## English
 
-Open [index.html](index.html) in a browser with VP9 support. The main film and 32 side-by-side studies come from the 3D project. The web previews are silent at 30 fps. The comparison player can use an original movie selected on the viewer’s device. A different opening offset can affect sync. The before-and-after slider uses the same time point in two production versions.
+Open [index.html](index.html) in a browser with VP9 support for the silent 30 fps previews. The [English site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en) loads YouTube on request. The [Chinese site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh) plays local previews and links to each part on Bilibili without embedding its player.
+
+On the Chinese site, select a local 3:39 soundtrack for the film (P1), the two-camera reel (P3) or the inline shot viewer. Both study players automatically recut the full track to match the 32 chapters. They also accept an already edited P3 track of about 159 seconds. MP3, M4A and WAV support varies by browser. Adjust the volume, replace the track or remove it at any time. Files stay in the browser and the selection clears on reload.
+
+For P2, select a local copy of the original to play it alongside v8. Matching start times keep the two videos in sync. The Bilibili link opens the three-panel version with the Blender clay view.
 
 Publish the repository’s `/docs` directory through [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Keep `.nojekyll` and `site/` alongside `index.html`. The project URL supplies the GitHub owner and repository. For a custom domain, set `repository` to `owner/repo` in [config.js](site/config.js).
 
-Attach `Bad-Apple-3D-v8.0.zip`, `Bad_Apple_Master.blend` and `SHA256SUMS.txt` to the `v8.0` release. GitHub provides the tagged source ZIP. Test the download links after the release is live. The [English site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en) plays YouTube videos. The [Chinese site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh) uses Bilibili. In [config.js](site/config.js), set a YouTube ID per language or supply each Chinese video's Bilibili ID and one-based part number. Third-party players load on request. The 32-shot viewer and offline previews use the bundled videos.
+Attach `Bad-Apple-3D-v8.0.zip`, `Bad_Apple_Master.blend` and `SHA256SUMS.txt` to the `v8.0` release. GitHub provides the tagged source ZIP. Test the download links after the release is live. Set the English YouTube IDs and the Chinese Bilibili link IDs and one-based part numbers in [config.js](site/config.js).
 
 ## Maintenance · 维护
 

@@ -287,8 +287,15 @@
 
 
   const screen=$("#screen"),quality=$("#quality");
+  const audio=window.createLocalAudio(chapters);
+  const options=$("#watchOptions"),inlineOptions=$("#inlineOptions");
+  let detachInline=null,detachPlayer=null;
   let reference="", referenceName="";
   function cleanScreen(){
+    detachPlayer?.();
+    detachPlayer=null;
+    options.replaceChildren();
+    options.hidden=true;
     all("#screen video").forEach(v=>{v.onended=v.onerror=v.onloadedmetadata=v.ontimeupdate=null;
       v.pause();v.removeAttribute("src");v.load()});
     screen.replaceChildren();
@@ -315,6 +322,10 @@
     screen.innerHTML=`<div class="sync"><div>${txt("原片","Original")}<video playsinline id="ref"></video></div><div>v8<video playsinline muted id="v8"></video></div></div>
       <div id="simulate"><button aria-label="${txt('播放或暂停','Play or pause')}">${icon("play")}</button><input type="range" aria-label="Time" min="0" max="219.1" value="0" step=".033"><time>00:00</time></div>`;
     const ref=$("#ref"),film=$("#v8"),bar=$("#simulate input"),toggle=$("#simulate button"),stamp=$("#simulate time");
+    if(lang==="zh"){
+      ref.muted=true;
+      detachPlayer=audio.attach(ref,"compare",options);
+    }
     ref.src=reference;film.src=url("film.webm");
     const limit=()=>Math.min(ref.duration||219.1,film.duration||219.1);
     const sync=t=>{
@@ -343,21 +354,33 @@
       cleanScreen();URL.revokeObjectURL(reference);reference="";syncPair(0);
     }));
   }
-  function externalVideo(type, time) {
-    // Do not request third-party resources until the visitor opens a film.
-    const seconds=Math.max(0,Math.floor(time));
+  // No Bilibili player, scripts or previews. Only the visitor can open this link.
+  function watchLink(holder,type,time=0){
     const part=settings.bilibili?.[type];
-    if(lang==="zh" && /^BV[A-Za-z0-9]{10}$/.test(part?.bvid) &&
-       Number.isInteger(part.p) && part.p>0){
-      const {bvid,p}=part;
-      const query=new URLSearchParams({bvid,p,t:seconds,autoplay:1,muted:0,danmaku:0});
-      return {
-        platform:"哔哩哔哩",
-        src:`https://player.bilibili.com/player.html?${query}`,
-        href:`https://www.bilibili.com/video/${bvid}/?p=${p}${seconds?'&t='+seconds:''}`,
-        label:"在 B 站观看 ↗"
-      };
+    if(!/^BV[A-Za-z0-9]{10}$/.test(part?.bvid)||!Number.isInteger(part.p)||part.p<1)return;
+    const link=document.createElement("a");
+    const seconds=Math.max(0,Math.floor(time));
+    link.href=`https://www.bilibili.com/video/${part.bvid}/?p=${part.p}${seconds?'&t='+seconds:''}`;
+    link.className="watchBili";
+    link.target="_blank";
+    link.rel="noopener noreferrer";
+    link.textContent="在 B 站观看 ↗";
+    link.title=["","P1 完整复刻","P2 三板对照","P3 三维验证"][part.p]||"哔哩哔哩";
+    holder.append(link);
+  }
+  function setupInlineOptions(){
+    detachInline?.();
+    detachInline=null;
+    inlineOptions.replaceChildren();
+    inlineOptions.hidden=lang!=="zh";
+    if(!inlineOptions.hidden){
+      watchLink(inlineOptions,"study");
+      detachInline=audio.attach(study,"study",inlineOptions);
     }
+  }
+  function externalVideo(type, time) {
+    if(lang!=="en")return null;
+    const seconds=Math.max(0,Math.floor(time));
     const clip=settings.youtube?.[type]?.[lang];
     if(!/^[-\w]{11}$/.test(clip||""))return null;
     return {
@@ -391,6 +414,8 @@
     all("#tabs button").forEach(b=>selected(b,b.dataset.film===type));
     const original=privateView&&!forceWeb;
     cinema.dataset.start=String(time);
+    options.hidden=lang!=="zh";
+    if(lang==="zh")watchLink(options,type,time);
     const clip=!original&&!forceWeb&&location.protocol!=="file:"&&externalVideo(type,time);
     if(clip){
       embedVideo(clip,type,time,tab.textContent);
@@ -404,9 +429,12 @@
     if(type==="film")player.poster=url("still/565.webp");
     if(type==="study")player.poster=url("still/camera.webp");
     if(time>0)player.currentTime=time+(original&&type==="film"?.033:0);
-    if(!original)player.muted=true;
+    if(!original){
+      player.muted=true;
+      if(lang==="zh")detachPlayer=audio.attach(player,type,options);
+    }
     screen.append(player);
-    const label=original?txt("本机成片   ·   60 FPS   ·   含音乐","Studio export   ·   60 FPS   ·   With music"):txt("网页预览   ·   30 FPS   ·   无声","Web edition   ·   30 FPS   ·   Silent");
+    const label=original?txt("本机成片   ·   60 FPS   ·   含音乐","Studio export   ·   60 FPS   ·   With music"):txt("","Web edition   ·   30 FPS   ·   Silent");
     setText(quality,label);
     if(original)quality.append("　·　",button(txt("切换到网页版","Web edition"),()=>showFilm(type,player.currentTime,true)));
     player.onerror=()=>{
@@ -450,7 +478,7 @@
     ];
     for(const [sel,zh,en] of controls)all(sel).forEach(el=>el.setAttribute('aria-label',txt(zh,en)));
     all("#stills button").forEach(el=>el.setAttribute('aria-label',txt("播放 ","Play from ")+el.textContent));
-    chapterMenu();showVersion(version,false);drawArchive();downloads();
+    chapterMenu();showVersion(version,false);drawArchive();downloads();setupInlineOptions();
   }
   function switchLang(){
     lang=lang==="zh"?"en":"zh";

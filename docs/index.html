@@ -10,10 +10,11 @@
 <meta property="og:description" content="A silhouette film built from scratch in Blender. Watch the film, step outside the camera and explore the project.">
 <meta property="og:type" content="website">
 <link rel="icon" href="site/apple.svg">
-<link rel="stylesheet" href="site/style.css?v=8-players">
-<script defer src="site/config.js?v=8-players"></script>
+<link rel="stylesheet" href="site/style.css?v=8-local-audio">
+<script defer src="site/config.js?v=8-local-audio"></script>
 <script defer src="site/data.js"></script>
-<script defer src="site/app.js?v=8-players"></script>
+<script defer src="site/local-audio.js?v=8-local-audio"></script>
+<script defer src="site/app.js?v=8-local-audio"></script>
 </head>
 <body id="top">
 <svg aria-hidden="true" class="sprites" xmlns="http://www.w3.org/2000/svg">
@@ -88,6 +89,7 @@
     <p id="caption"></p>
     <div class="steps"><button id="shot" class="shot"></button><button id="prev" aria-label="Previous"><svg><use href="#i-prev"/></svg></button><button id="next" aria-label="Next"><svg><use href="#i-next"/></svg></button></div>
    </div>
+   <div class="watchOptions" id="inlineOptions" hidden></div>
   </div>
   <div class="under"><div id="highlights"></div><button class="link" data-film="study"><span data-en="Watch the reel">观看验证片</span><svg><use href="#i-out"/></svg></button></div>
  </section>
@@ -147,9 +149,10 @@
  <a class="link" href="#top"><span data-en="Back to top">返回顶部</span><svg><use href="#i-up"/></svg></a>
 </footer>
 <dialog id="cinema">
- <div class="filmTop"><div id="tabs"><button data-film="film" data-en="Film">正片</button><button data-film="compare" data-en="Comparison">三板对照</button><button data-film="study" data-en="3D study">三维验证</button></div>
+ <div class="filmTop"><div id="tabs"><button data-film="film" data-en="Film">正片</button><button data-film="compare" data-en="Comparison">原片对照</button><button data-film="study" data-en="3D study">三维验证</button></div>
  <button class="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button></div>
- <div id="screen"></div><div id="quality"></div>
+ <div id="screen"></div>
+ <div id="watchBar"><div id="quality"></div><div class="watchOptions" id="watchOptions" hidden></div></div>
 </dialog>
 <dialog id="guide"><div class="paper"><span class="mono">BAD APPLE!! &nbsp; / &nbsp; V8</span><button class="dismiss" aria-label="Close"><svg><use href="#i-close"/></svg></button></div><article id="doc"></article></dialog>
 <div id="toast" role="status"></div>

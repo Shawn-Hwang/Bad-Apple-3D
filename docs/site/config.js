@@ -3,7 +3,7 @@
 window.PROJECT_CONFIG = {
   repository: "", // "owner/repo"
   release: "v8.0",
-  // Chinese player. Each part number is one-based, even for a single video.
+  // Chinese outbound links only. Part numbers start at 1.
   bilibili: {
     film:    { bvid: "BV17GCSz8Exk", p: 1 },
     compare: { bvid: "BV17GCSz8Exk", p: 2 },
