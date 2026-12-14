@@ -10,13 +10,13 @@
 
 这是一部由人提出创作方向、逐镜反馈，AI 协助编写程序和制作动画的东方 Project 同人作品。角色、道具、动作、转场和摄影机由 Blender 与 Python 构建。导出时，C 语言光栅化程序会读取动画在各时刻的实际三维网格。原片用于观察动作、测量时序和比较效果。
 
-**在 B 站观看**  ·  [P1 完整复刻](https://www.bilibili.com/video/BV17GCSz8Exk/?p=1)  ·  [P2 三板对照](https://www.bilibili.com/video/BV17GCSz8Exk/?p=2)  ·  [P3 转场与三维运镜](https://www.bilibili.com/video/BV17GCSz8Exk/?p=3)
+**在 B 站观看有声完整版**  ·  [P1 完整复刻](https://www.bilibili.com/video/BV17GCSz8Exk/?p=1)  ·  [P2 三板对照](https://www.bilibili.com/video/BV17GCSz8Exk/?p=2)  ·  [P3 转场与三维运镜](https://www.bilibili.com/video/BV17GCSz8Exk/?p=3)
 
 ## 从哪里开始
 
-[中文项目页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)默认静音。P1 正片、P3 双机位和镜头拆解区可添加本地完整配乐，后两者会自动按 32 章重排音轨。P2 可选本地原片同步对照，三板版见上方 B 站链接。所选文件只在浏览器内处理，刷新后清除。[英文项目页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)使用 YouTube。
+[中文项目页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)站内静音，可直接播放 P1 正片、P2 中文三板对照和 P3 双机位验证片。P2 上方是 v8 成片，左下角是原片，右下角是 Blender 灰模。镜头拆解区可逐段查看 32 个双机位镜头。[英文项目页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)使用 YouTube。
 
-页面另有 11 组跨版本画面对比和 21 条中英双语提示词。[查看音轨格式、本地浏览和 GitHub Pages 发布方法](docs/PAGES.md)。
+页面另有 11 组跨版本画面对比和 21 条中英双语提示词。[查看本地浏览和 GitHub Pages 发布方法](docs/PAGES.md)。
 
 | 想做什么 | 推荐入口 |
 |---|---|
@@ -25,7 +25,7 @@
 | 修改分镜或复现成片渲染 | 在 Releases 下载 **Bad-Apple-3D-v8.0.zip**，里面有总工程、分镜、源码、提示词和文档。 |
 | 研究代码 | 依次看[组装时间轴](src/master.py)、[投影网格](src/render.py)、[深度测试](src/depth.c)和[动作残影](src/exposure.py)。 |
 
-Git 仓库和 GitHub 自动生成的 **Source code** 压缩包包含项目页、两部 30 fps 静音网页预览、提示词、源码和文档。Blender 文件单独放在 Releases。工程默认静音，发布内容不含原片、原声或全分辨率的 60 fps 导出视频。
+Git 仓库和 GitHub 自动生成的 **Source code** 压缩包包含项目页、静音网页预览、提示词、源码和文档。Blender 文件单独放在 Releases。工程默认静音。原片画面仅用于 P2 三板对照，发布包不提供独立原视频、音频或全分辨率的 60 fps 导出视频。
 
 ## 打开总工程
 
@@ -56,6 +56,6 @@ python3 tools/verify.py --project
 - [历版制作记录](docs/HISTORY.zh-CN.md)讲解苹果核、杯子碎片和双手转场的改进过程。
 - [剪辑表](notes/edit.json)以每秒 30 帧编排。从 1 起算，原片帧号 F 对应总工程帧号 **d = 2F − 1**。
 - [验证记录](docs/CHECKS.md)说明清理前后的复渲测试，以及与旧渲染缓存的少量差异。
-- [视频封面提示词](docs/thumbnail-prompts.md)和[项目页 AI 头图说明](docs/hero-art.md)单独收录。本文的动图和两部网页视频均取自三维工程的实际渲染。
+- [视频封面提示词](docs/thumbnail-prompts.md)和[项目页 AI 头图说明](docs/hero-art.md)单独收录。本文的动图、正片和双机位视频均取自工程渲染。三板对照另在左下角展示原片。
 
 本项目为非官方东方 Project 同人作品，不授予原视频、配乐或原作角色的使用许可。详见[项目范围](docs/SCOPE.md)。

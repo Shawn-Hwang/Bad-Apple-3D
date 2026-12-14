@@ -287,75 +287,24 @@
 
 
   const screen=$("#screen"),quality=$("#quality");
-  const audio=window.createLocalAudio(chapters);
   const options=$("#watchOptions"),inlineOptions=$("#inlineOptions");
-  let detachInline=null,detachPlayer=null;
-  let reference="", referenceName="";
   function cleanScreen(){
-    detachPlayer?.();
-    detachPlayer=null;
     options.replaceChildren();
     options.hidden=true;
-    all("#screen video").forEach(v=>{v.onended=v.onerror=v.onloadedmetadata=v.ontimeupdate=null;
-      v.pause();v.removeAttribute("src");v.load()});
+    all("#screen video").forEach(v=>{
+      v.onerror=null;
+      v.pause();
+      v.removeAttribute("src");
+      v.load();
+    });
     screen.replaceChildren();
     quality.replaceChildren();
   }
   cinema.addEventListener('close',()=>{
-    if(cinema.open)return;
-    cleanScreen();
-    if(reference){URL.revokeObjectURL(reference);reference="";referenceName=""}
+    if(!cinema.open)cleanScreen();
   });
-  function syncPair(time){
-    if(!reference){
-      screen.innerHTML='<div class="choose"><h3></h3><p></p><input type="file" accept="video/*"></div>';
-      setText($("#screen h3"),txt("选择你本机的原片","Select the original on your device"));
-      setText($("#screen p"),txt("选择原版视频，与 v8 同步并排播放。视频只在你的浏览器中打开，不会上传。","Choose your copy of the original to watch it next to v8 in sync. Your file stays in your browser."));
-      const input=$("#screen input");
-      input.onchange=()=>{
-        const file=input.files[0];
-        if(file){reference=URL.createObjectURL(file);referenceName=file.name;syncPair(time)}
-      };
-      setText(quality,txt("此页面不分发原片。","No original footage is distributed with this page."));
-      return;
-    }
-    screen.innerHTML=`<div class="sync"><div>${txt("原片","Original")}<video playsinline id="ref"></video></div><div>v8<video playsinline muted id="v8"></video></div></div>
-      <div id="simulate"><button aria-label="${txt('播放或暂停','Play or pause')}">${icon("play")}</button><input type="range" aria-label="Time" min="0" max="219.1" value="0" step=".033"><time>00:00</time></div>`;
-    const ref=$("#ref"),film=$("#v8"),bar=$("#simulate input"),toggle=$("#simulate button"),stamp=$("#simulate time");
-    if(lang==="zh"){
-      ref.muted=true;
-      detachPlayer=audio.attach(ref,"compare",options);
-    }
-    ref.src=reference;film.src=url("film.webm");
-    const limit=()=>Math.min(ref.duration||219.1,film.duration||219.1);
-    const sync=t=>{
-      ref.currentTime=film.currentTime=Math.min(t,limit());bar.value=ref.currentTime;
-    };
-    function pause(){ref.pause();film.pause();toggle.innerHTML=icon("play")}
-    function play(){
-      if(ref.currentTime>=limit()-.06)sync(0);
-      Promise.all([ref.play(),film.play()]).then(()=>toggle.innerHTML="Ⅱ").catch(pause);
-    }
-    ref.onloadedmetadata=()=>{bar.max=limit();sync(time)};
-    ref.ontimeupdate=()=>{
-      bar.value=ref.currentTime;setText(stamp,clock(ref.currentTime));
-      if(ref.currentTime>=limit())pause();
-      if(Math.abs(ref.currentTime-film.currentTime)>.075&&!film.seeking)film.currentTime=ref.currentTime;
-    };
-    ref.onerror=()=>{
-      quality.replaceChildren(button(txt("无法解码。点击更换原片。","Unable to decode. Choose another file."),()=>{
-        cleanScreen();URL.revokeObjectURL(reference);reference="";syncPair(0);
-      }));
-    };
-    toggle.onclick=()=>ref.paused?play():pause();
-    bar.oninput=()=>sync(Number(bar.value));
-    ref.onended=film.onended=pause;
-    quality.replaceChildren(button(txt("更换原片","Change original")+"  ·  "+referenceName,()=>{
-      cleanScreen();URL.revokeObjectURL(reference);reference="";syncPair(0);
-    }));
-  }
   // No Bilibili player, scripts or previews. Only the visitor can open this link.
-  function watchLink(holder,type,time=0){
+  function watchLink(holder,type,time=0,silent=true){
     const part=settings.bilibili?.[type];
     if(!/^BV[A-Za-z0-9]{10}$/.test(part?.bvid)||!Number.isInteger(part.p)||part.p<1)return;
     const link=document.createElement("a");
@@ -364,19 +313,19 @@
     link.className="watchBili";
     link.target="_blank";
     link.rel="noopener noreferrer";
-    link.textContent="在 B 站观看 ↗";
+    if(silent){
+      const note=document.createElement("span");
+      note.textContent="站内静音预览";
+      holder.append(note);
+    }
+    link.textContent=silent?"有声完整版请到 B 站观看 ↗":"在 B 站观看 ↗";
     link.title=["","P1 完整复刻","P2 三板对照","P3 三维验证"][part.p]||"哔哩哔哩";
     holder.append(link);
   }
   function setupInlineOptions(){
-    detachInline?.();
-    detachInline=null;
     inlineOptions.replaceChildren();
     inlineOptions.hidden=lang!=="zh";
-    if(!inlineOptions.hidden){
-      watchLink(inlineOptions,"study");
-      detachInline=audio.attach(study,"study",inlineOptions);
-    }
+    if(!inlineOptions.hidden)watchLink(inlineOptions,"study");
   }
   function externalVideo(type, time) {
     if(lang!=="en")return null;
@@ -401,7 +350,7 @@
     const a=document.createElement("a");
     a.href=clip.href;
     a.target="_blank";a.rel="noopener";a.textContent=clip.label;
-    const backup=type==="compare"?txt("本地原片对照","Compare a local file"):txt("静音备用版","Silent preview");
+    const backup=type==="compare"?"Silent preview (Chinese labels)":"Silent preview";
     quality.append(a,"　·　",button(backup,()=>showFilm(type,time,true)));
   }
   function showFilm(type,time=0,forceWeb=false){
@@ -415,24 +364,21 @@
     const original=privateView&&!forceWeb;
     cinema.dataset.start=String(time);
     options.hidden=lang!=="zh";
-    if(lang==="zh")watchLink(options,type,time);
+    if(lang==="zh")watchLink(options,type,time,!original);
     const clip=!original&&!forceWeb&&location.protocol!=="file:"&&externalVideo(type,time);
     if(clip){
       embedVideo(clip,type,time,tab.textContent);
       return;
     }
-    if(!original&&type==="compare"){syncPair(time);return}
     const name={film:"Bad_Apple_3D_v8",compare:"Compare_v8_"+lang.toUpperCase(),study:"3D_Verification_v8_"+lang.toUpperCase()}[type];
     const player=document.createElement("video");
     player.controls=true;player.playsInline=true;
     player.src=original?"../v8/output/"+name+".mp4":url(type+".webm");
     if(type==="film")player.poster=url("still/565.webp");
     if(type==="study")player.poster=url("still/camera.webp");
+    if(type==="compare"&&!original)player.poster=url("still/compare.webp");
     if(time>0)player.currentTime=time+(original&&type==="film"?.033:0);
-    if(!original){
-      player.muted=true;
-      if(lang==="zh")detachPlayer=audio.attach(player,type,options);
-    }
+    if(!original)player.muted=true;
     screen.append(player);
     const label=original?txt("本机成片   ·   60 FPS   ·   含音乐","Studio export   ·   60 FPS   ·   With music"):txt("","Web edition   ·   30 FPS   ·   Silent");
     setText(quality,label);

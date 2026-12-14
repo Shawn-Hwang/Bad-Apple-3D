@@ -12,7 +12,7 @@ The local v8 release candidate was checked on Linux x86-64 with Blender 4.5.17 L
 | Rebuild from the 15 supplied takes | 42 of 42 strip midpoints match the production frame cache. |
 | Geometric tests | The two hands first show an isolated projected gap at 12568. Thumb-to-palm contact starts at 12569. The stored v8 geometry measurements match the new run. |
 | Sound | A generated 48 kHz test tone was converted, linked by relative path and reopened in a separate copy. Silent and sound-enabled 90-frame previews both decoded successfully. The silent master was unchanged. |
-| Comparison | A 12-frame sample from each language was encoded with a synthetic reference pattern. Full comparison movies and production audio are excluded. |
+| Comparison | A 12-frame sample from each language was encoded with a synthetic reference pattern. The site now offers a smaller silent comparison. The 60 fps comparison exports and production audio are excluded. |
 
 ## Reproduction limits
 
@@ -24,7 +24,7 @@ The comparison above uses fresh renders on both sides. Comparing the same sample
 | 11884 | Color camera | 0.47138 / 0.21673 / 0.20075 |
 | 12256 | Clay camera | 0.00011 / 0.00010 / 0.00008 |
 
-The original [fingerprint list](../project/v8_fingerprint.json) covers 233 samples. The print test also renders 12547, which has no entry in that list. These checks cover a sample of the 13,146 frames. The distribution omits the old cache and the full-resolution 60 fps exports. The [two silent web previews](SCOPE.md) run at 30 fps. Use freshly rendered master frames for pixel comparisons.
+The original [fingerprint list](../project/v8_fingerprint.json) covers 233 samples. The print test also renders 12547, which has no entry in that list. These checks cover a sample of the 13,146 frames. The distribution omits the old cache and the full-resolution 60 fps exports. The [three silent web previews](SCOPE.md) run at 30 fps. Use freshly rendered master frames for pixel comparisons.
 
 ## 中文摘要
 
@@ -32,7 +32,7 @@ The original [fingerprint list](../project/v8_fingerprint.json) covers 233 sampl
 
 对比历史缓存时，上表三个帧在原工程和清理后工程中都可复现少量差异。原有指纹记录覆盖 233 帧，另渲染了未收录的 12547 帧。以上属于抽样验证，未逐帧比对整部成片。依赖安装使用本机已有、通过哈希校验的离线安装包。
 
-旧缓存与全分辨率的 60 fps 导出视频未随包提供。[两部静音网页预览](SCOPE.md)均为 30 fps。比对像素时请使用从总工程重新渲染的帧。
+旧缓存与全分辨率的 60 fps 导出视频未随包提供。[三部静音网页预览](SCOPE.md)均为 30 fps。比对像素时请使用从总工程重新渲染的帧。
 
 ## Repeat locally
 

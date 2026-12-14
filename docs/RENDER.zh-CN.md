@@ -50,7 +50,7 @@ python3 tools/verify.py --project
 第二机位直接读取**分镜文件**。灰模输出到 `.cache/studio/frames/`，[32 个选段](../notes/verification.md)的分色视角输出到 `.cache/studio/orbit/`。成片机位读取**总工程**。修改总工程不会反向写回分镜。
 
 - 正片全部渲染后，运行 `./proof.sh --skip` 生成双语双机位验证片。未导入音乐时保持静音。
-- 只有三板对照需要匹配的 30 fps 原片。将自备视频命名为 `bad_apple_original.mp4` 放到根目录，等正片和灰模序列完成后运行 `./compare.sh`。
+- [在线观看三板对照](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh#studio)无需准备文件。自行重新导出三板对照时才需要匹配的 30 fps 原片。将自备视频命名为 `bad_apple_original.mp4` 放到根目录，等正片和灰模序列完成后运行 `./compare.sh`。
 - 从分镜重新组装时间轴时，在工程副本中运行 `./master.sh --out project/Rebuilt.blend`，再运行 `./print.sh --master project/Rebuilt.blend --frames 12561`。组装脚本会从分镜源码更新共享效果模块和曝光表。这条流程从已有分镜开始，不重放历次建模会话。
 - 建议使用根目录脚本。分镜目录保留了不同制作阶段的程序。部分旧检查和迁移工具依赖前版工程、原片或制作缓存。`archive/production/` 中的内部打包脚本仅供阅读。
 

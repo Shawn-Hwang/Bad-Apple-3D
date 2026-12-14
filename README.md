@@ -14,7 +14,7 @@ This is a fan-made, AI-assisted recreation of the **Bad Apple!!** silhouette vid
 
 ## Choose a starting point
 
-The **bilingual project page** pairs the v8 film with a two-camera study of 32 transitions and camera moves. Compare 11 shots across versions and read all 21 prompts in the original Chinese or in English. [See how to view the page locally or publish it with GitHub Pages.](docs/PAGES.md)
+The **bilingual project page** shows the v8 film, a three-panel comparison with the original and a two-camera study of 32 transitions and camera moves. Compare 11 shots across versions and read all 21 prompts in the original Chinese or in English. [See how to view the page locally or publish it with GitHub Pages.](docs/PAGES.md)
 
 | I want to… | Start here |
 |---|---|
@@ -23,7 +23,7 @@ The **bilingual project page** pairs the v8 film with a two-camera study of 32 t
 | Edit individual shots or reproduce the rendering pipeline | Download **Bad-Apple-3D-v8.0.zip** from Releases. It includes the master, shot files, source, prompts and documentation. |
 | Read the implementation | Browse [scene assembly](src/master.py), [mesh projection](src/render.py), [depth testing](src/depth.c) and [motion trails](src/exposure.py). |
 
-The repository and GitHub’s **Source code** downloads include the site, its two silent 30 fps previews, the prompts, code and documentation. The editable Blender files are separate release assets. The project opens without sound. The original video, soundtrack and full-resolution 60 fps exports are excluded.
+The current repository includes the site, three silent 30 fps previews, the prompts, code and documentation. The editable Blender files are separate release assets. The project opens without sound. Reference footage appears in the comparison panel only. The standalone original video, soundtrack and full-resolution 60 fps exports are excluded.
 
 ## Open the edit
 
@@ -54,6 +54,6 @@ Open `renders/master/01075.png`. Blender's native preview is useful for posing. 
 - [Version history and technical notes](docs/HISTORY.md) trace an apple core, a ceramic shard and the space between two hands through successive revisions.
 - [Shot list](notes/edit.json) records the edit in one-based 30 Hz authoring frames. Master frame **d = 2F − 1**.
 - [Verification notes](docs/CHECKS.md) describe re-render tests and small differences from the production cache.
-- [Thumbnail prompts](docs/thumbnail-prompts.md) and the [AI-generated website illustration](docs/hero-art.md) are documented separately. The GIF and both web videos use actual project renders.
+- [Thumbnail prompts](docs/thumbnail-prompts.md) and the [AI-generated website illustration](docs/hero-art.md) are documented separately. The GIF, film and camera study use project renders. The comparison also shows the original footage in the lower left.
 
 This is an unofficial Touhou Project fan work. No license for the original video, soundtrack or underlying characters is offered here. See [project scope](docs/SCOPE.md).

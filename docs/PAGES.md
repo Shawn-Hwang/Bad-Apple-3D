@@ -4,18 +4,15 @@
 
 ## 在线播放
 
-[中文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)默认静音，P1、P2、P3 各有直达 B 站的链接，站内不加载 B 站播放器。[英文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)在点击播放后加载 YouTube。
+[中文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh)站内静音。**有声完整版请到 B 站观看** · [P1 完整复刻](https://www.bilibili.com/video/BV17GCSz8Exk/?p=1) · [P2 三板对照](https://www.bilibili.com/video/BV17GCSz8Exk/?p=2) · [P3 转场与三维运镜](https://www.bilibili.com/video/BV17GCSz8Exk/?p=3)
 
-- **P1 正片、P3 分色双机位与镜头拆解区**均可在中文页选择本地音轨。建议使用与原片起点一致的 3 分 39 秒完整配乐。P3 和镜头拆解区会按 32 章的切点自动重排，也可直接使用已剪好的约 159 秒 P3 音轨。
-- **P2 原片对照**可选择本地原片，与 v8 同步并排播放。要同时看成片、原片和 Blender 灰模，请打开 P2 的 B 站链接。
-
-音轨支持 MP3、M4A、WAV，具体取决于浏览器。可随时调整音量、更换或移除音轨。所选文件仅在浏览器内处理，刷新页面后需重新选择。
+中文页的 P2 直接播放 v8 中文三板对照。上方是成片，左下角是原片，右下角是 Blender 灰模。网页不单独提供原视频或音频。[英文主页](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en)在点击播放后加载 YouTube。
 
 ## 本地查看
 
 打开 `docs/index.html` 即可离线使用，无需启动服务器。界面按浏览器语言选择中文或英文，右上角可以切换。没有设置仓库地址时，下载区会显示随包文档。完整发行包的主文件位于 `project/Bad_Apple_Master.blend`。
 
-正片和双机位影片分别使用 960 × 720 和 1152 × 432 的 30 fps 无声 VP9 预览，浏览器需要支持 WebM。双机位的左侧为成片，右侧为同一时刻的分色三维画面。滑杆的两侧均为项目不同版本的实际渲染。对照原片时可选择自己设备上的视频，只在本机播放。若手头的原片片头长度不同，画面可能不同步。
+三部静音预览均为 30 fps，浏览器需支持 WebM 和 VP9。正片为 960 × 720，三板对照为 864 × 1080，双机位为 1152 × 432。双机位的左侧为成片，右侧为同一时刻的分色三维画面。滑杆的两侧均为项目不同版本的实际渲染。
 
 ## 部署
 
@@ -39,11 +36,9 @@
 
 ## English
 
-Open [index.html](index.html) in a browser with VP9 support for the silent 30 fps previews. The [English site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en) loads YouTube on request. The [Chinese site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh) plays local previews and links to each part on Bilibili without embedding its player.
+Open [index.html](index.html) in a browser with VP9 support for the silent 30 fps previews. The [English site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=en) loads YouTube on request. Playback on the [Chinese site](https://shawn-hwang.github.io/Bad-Apple-3D/?lang=zh) is silent. Watch the full videos with sound on Bilibili via the [P1 film](https://www.bilibili.com/video/BV17GCSz8Exk/?p=1), [P2 comparison](https://www.bilibili.com/video/BV17GCSz8Exk/?p=2) and [P3 camera studies](https://www.bilibili.com/video/BV17GCSz8Exk/?p=3) links.
 
-On the Chinese site, select a local 3:39 soundtrack for the film (P1), the two-camera reel (P3) or the inline shot viewer. Both study players automatically recut the full track to match the 32 chapters. They also accept an already edited P3 track of about 159 seconds. MP3, M4A and WAV support varies by browser. Adjust the volume, replace the track or remove it at any time. Files stay in the browser and the selection clears on reload.
-
-For P2, select a local copy of the original to play it alongside v8. Matching start times keep the two videos in sync. The Bilibili link opens the three-panel version with the Blender clay view.
+P2 on the Chinese site plays the silent v8 comparison directly. The finished film appears above the original footage on the lower left and the Blender clay view on the lower right. The site provides no standalone original video or audio file.
 
 Publish the repository’s `/docs` directory through [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site). Keep `.nojekyll` and `site/` alongside `index.html`. The project URL supplies the GitHub owner and repository. For a custom domain, set `repository` to `owner/repo` in [config.js](site/config.js).
 

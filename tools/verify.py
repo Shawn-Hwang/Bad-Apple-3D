@@ -34,7 +34,9 @@ def check_site(views):
     for frame in stills:
         name = site / f"media/still/{frame}.webp"
         require(name.is_file() and 0 < frame <= 13146, name)
-    require((site / "media/film.webm").is_file(), "Missing film")
+    for video in ("film", "compare", "study"):
+        require((site / f"media/{video}.webm").is_file(), f"Missing {video} preview")
+    require((site / "media/still/compare.webp").is_file(), "Missing comparison poster")
     bundle = (site / "data.js").read_text(encoding="utf8").split("window.PROJECT_DATA=", 1)[1]
     data = json.loads(bundle.rstrip().removesuffix(";"))
     pairs = load("docs/site/media/evolution/index.json")
