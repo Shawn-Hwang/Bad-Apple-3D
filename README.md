@@ -10,6 +10,8 @@ What does the silhouette hide? Watch the tip of a falling petal become the bow o
 
 This is a fan-made, AI-assisted recreation of the **Bad Apple!!** silhouette video. The production started with a Chinese brief and evolved through shot-by-shot feedback. Characters, props, cameras and transitions were built in Blender with Python. A small C rasterizer draws the evaluated meshes. The original video served as reference for timing, posing and review.
 
+**Watch on YouTube**  ·  [P1 — Full film](https://youtu.be/LC7Fd62wyv0)  ·  [P2 — Three-way comparison](https://youtu.be/IfZOxp_xro4)  ·  [P3 — Transitions and camera moves](https://youtu.be/Xl3YtynRW0g)
+
 ## Choose a starting point
 
 The **bilingual project page** pairs the v8 film with a two-camera study of 32 transitions and camera moves. Compare 11 shots across versions and read all 21 prompts in the original Chinese or in English. [See how to view the page locally or publish it with GitHub Pages.](docs/PAGES.md)

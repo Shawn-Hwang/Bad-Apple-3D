@@ -171,7 +171,11 @@ dialog::backdrop{background:#09090bcf;backdrop-filter:blur(7px)}
 #tabs button.active{color:white;border-color:var(--red)}
 #screen{background:#000;text-align:center}
 #screen video,#screen iframe{border:none;width:100%;max-height:calc(91dvh - 116px);display:block}
-#screen iframe{aspect-ratio:16/9}
+#screen iframe{aspect-ratio:16/9;min-height:min(200px,calc(91dvh - 116px))}
+#cinema[data-film="film"] iframe{aspect-ratio:4/3}
+#cinema[data-film="compare"]:has(iframe){width:min(95vw,max(460px,calc(72dvh - 92px)))}
+#cinema[data-film="compare"] iframe{aspect-ratio:4/5}
+#cinema[data-film="study"] iframe{aspect-ratio:15/7}
 #quality{padding:11px 22px;color:#c6c6cf;font-size:13px}
 #quality a{text-decoration:underline}
 #screen .choose{max-width:590px;margin:auto;padding:65px 20px;display:grid;gap:20px;justify-items:center;font-size:16px}

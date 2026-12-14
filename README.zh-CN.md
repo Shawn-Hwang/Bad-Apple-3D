@@ -10,6 +10,8 @@
 
 这是一部由人提出创作方向、逐镜反馈，AI 协助编写程序和制作动画的东方 Project 同人作品。角色、道具、动作、转场和摄影机由 Blender 与 Python 构建。导出时，C 语言光栅化程序会读取动画在各时刻的实际三维网格。原片用于观察动作、测量时序和比较效果。
 
+**在 B 站观看**  ·  [P1 完整复刻](https://www.bilibili.com/video/BV17GCSz8Exk/?p=1)  ·  [P2 三板对照](https://www.bilibili.com/video/BV17GCSz8Exk/?p=2)  ·  [P3 转场与三维运镜](https://www.bilibili.com/video/BV17GCSz8Exk/?p=3)
+
 ## 从哪里开始
 
 在**中英双语项目页**观看 v8 正片，还能用第二机位拆解 32 段转场与运镜。页面提供 11 组跨版本画面对比，以及全部 21 条创作提示词的中文原文和英文译文。[查看本地浏览和 GitHub Pages 发布方法](docs/PAGES.md)。

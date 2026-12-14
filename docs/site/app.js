@@ -343,6 +343,44 @@
       cleanScreen();URL.revokeObjectURL(reference);reference="";syncPair(0);
     }));
   }
+  function externalVideo(type, time) {
+    // Do not request third-party resources until the visitor opens a film.
+    const seconds=Math.max(0,Math.floor(time));
+    const part=settings.bilibili?.[type];
+    if(lang==="zh" && /^BV[A-Za-z0-9]{10}$/.test(part?.bvid) &&
+       Number.isInteger(part.p) && part.p>0){
+      const {bvid,p}=part;
+      const query=new URLSearchParams({bvid,p,t:seconds,autoplay:1,muted:0,danmaku:0});
+      return {
+        platform:"哔哩哔哩",
+        src:`https://player.bilibili.com/player.html?${query}`,
+        href:`https://www.bilibili.com/video/${bvid}/?p=${p}${seconds?'&t='+seconds:''}`,
+        label:"在 B 站观看 ↗"
+      };
+    }
+    const clip=settings.youtube?.[type]?.[lang];
+    if(!/^[-\w]{11}$/.test(clip||""))return null;
+    return {
+      platform:"YouTube",
+      src:`https://www.youtube-nocookie.com/embed/${clip}?start=${seconds}&autoplay=1&playsinline=1`,
+      href:`https://www.youtube.com/watch?v=${clip}${seconds?'&t='+seconds+'s':''}`,
+      label:txt("在 YouTube 观看 ↗","Watch on YouTube ↗")
+    };
+  }
+  function embedVideo(clip, type, time, title) {
+    const player=document.createElement("iframe");
+    player.title=`Bad Apple!! in 3D · ${title} · ${clip.platform}`;
+    player.referrerPolicy="strict-origin-when-cross-origin";
+    player.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
+    player.allowFullscreen=true;
+    player.src=clip.src;
+    screen.append(player);
+    const a=document.createElement("a");
+    a.href=clip.href;
+    a.target="_blank";a.rel="noopener";a.textContent=clip.label;
+    const backup=type==="compare"?txt("本地原片对照","Compare a local file"):txt("静音备用版","Silent preview");
+    quality.append(a,"　·　",button(backup,()=>showFilm(type,time,true)));
+  }
   function showFilm(type,time=0,forceWeb=false){
     study.pause();
     cleanScreen();
@@ -351,20 +389,11 @@
     const tab=cinema.querySelector('[data-film="'+type+'"]');
     tab.focus({preventScroll:true});
     all("#tabs button").forEach(b=>selected(b,b.dataset.film===type));
-    const clip=settings.youtube[type][lang]||settings.youtube[type].en||settings.youtube[type].zh;
     const original=privateView&&!forceWeb;
-    if(!original&&!forceWeb&&/^[-\w]{11}$/.test(clip)&&location.protocol!=="file:"){
-      const player=document.createElement("iframe");
-      player.title="Bad Apple!! in 3D";
-      player.referrerPolicy="strict-origin-when-cross-origin";
-      player.src=`https://www.youtube-nocookie.com/embed/${clip}?start=${Math.floor(time)}&autoplay=1&playsinline=1`;
-      player.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
-      player.allowFullscreen=true;
-      screen.append(player);
-      const a=document.createElement("a");
-      a.href=`https://www.youtube.com/watch?v=${clip}&t=${Math.floor(time)}s`;
-      a.target="_blank";a.rel="noopener";a.textContent=txt("在 YouTube 观看 ↗","Watch on YouTube ↗");
-      quality.append(a,"　·　",button(txt("网页备用版","Web fallback"),()=>showFilm(type,time,true)));
+    cinema.dataset.start=String(time);
+    const clip=!original&&!forceWeb&&location.protocol!=="file:"&&externalVideo(type,time);
+    if(clip){
+      embedVideo(clip,type,time,tab.textContent);
       return;
     }
     if(!original&&type==="compare"){syncPair(time);return}
@@ -393,7 +422,10 @@
     const target=b.dataset.film;
     if(cinema.open&&target===current)return;
     const sameClock=cinema.open&&target!=="study"&&current!=="study";
-    showFilm(target,sameClock?($("#screen video")?.currentTime||0):0);
+    // Cross-origin players do not expose the current playhead to the page.
+    // Preserve the requested cue when switching between the two full-length films.
+    const cue=$("#screen video")?.currentTime??Number(cinema.dataset.start||0);
+    showFilm(target,sameClock?cue:0);
   });
 
   function translate(){

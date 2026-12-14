@@ -28,7 +28,7 @@ def check_site(views):
     index = (site.parent / "index.html").read_text(encoding="utf8")
     require('data-edit="public"' in index and (site.parent / '.nojekyll').is_file(), "Pages entry")
     for name in re.findall(r'(?:href|src)="(site/[^"]+)"', index):
-        require((site.parent / name).is_file(), name)
+        require((site.parent / name.partition("?")[0]).is_file(), name)
     src = (site / "app.js").read_text(encoding="utf8")
     stills = json.loads(re.search(r"const frames=(\[[0-9, ]+\])", src).group(1))
     for frame in stills:
